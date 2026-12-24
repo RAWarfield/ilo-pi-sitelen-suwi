@@ -1,6 +1,6 @@
-# Sitelen sitelen editor (MVP)
+# sitelen suwi editor (WIP)
 
-A browser-local TypeScript application for composing sitelen sitelen using the annotated Toki Pona notation developed in the referenced conversation. Type on the left; SVG updates on the right. The first cursor H or V determines row or column layout (default V); its state persists within the level. Fit blocks have no default padding. H/V supplies the nominal lane and direction; each incoming glyph is docked against the already placed neighbors on both axes using both sides’ actual contours. Earlier glyphs stay fixed. A local `+` command explicitly overrides docking with a fixed gap. Overlapping glyphs use adaptive paint order unless the author specifies `Z`. Filled containers retain the size of the unframed composition; their infixes now fit the actual connected interior, keeping a 75% nominal scale for broad frames and reclaiming useful asymmetric space in narrow frames while limiting final rendered distortion and preserving physical clearance. Incoming glyphs may bend locally at their facing edges, and sentence-ending punctuation docks against the full lower silhouette instead of a single closest point. A lighter document-unit pen, gently rounded frame bodies, optional lane-spanning frames, and shallower punctuation give a less tiled default style. Pen thickness stays constant under ordinary stretching; very tiny default glyphs receive a readability safeguard. Each glyph stays its own size, and a source newline starts a new document column. The fit block remains the independent allocation for %, Q, F, clipping, padding, margins and spacers. The * command scales the entire fit block (including inner padding and contents), reserving the correct space before the next glyph; intentional scaling changes geometry without proportionally stretching pen thickness. Drag the divider, zoom independently of the composition, and download a standalone vector SVG. The Notation dialog is an expandable command/effect table with minimal abstract SVG diagrams. The separate Variants dialog shows all authored word, enclosure, cartouche and punctuation artwork, indexed using actual X lookups and excluding syllables.
+A browser-local TypeScript application for composing sitelen sitelen using the annotated Toki Pona notation developed in the referenced conversation. Type on the left; SVG updates on the right. The first cursor H or V determines row or column layout (default V); its state persists within the level. Fit blocks have no default padding. H/V supplies the nominal lane and direction; each incoming glyph is docked against the already placed neighbors on both axes using both sides’ actual contours. Earlier glyphs stay fixed. A local `+` command explicitly overrides docking with a fixed gap. Overlapping glyphs use adaptive paint order unless the author specifies `Z`. Filled containers retain the size of the unframed composition; their infixes now fit the actual connected interior, keeping a 75% nominal scale for broad frames and reclaiming useful asymmetric space in narrow frames while limiting final rendered distortion and preserving physical clearance. Incoming glyphs may bend locally at their facing edges, and sentence-ending punctuation docks against the full lower silhouette instead of a single closest point. A lighter document-unit pen, gently rounded frame bodies, optional lane-spanning frames, and shallower punctuation give a less tiled default style. Pen thickness stays constant under ordinary stretching; very tiny default glyphs receive a readability safeguard. Each glyph stays its own size, and a source newline starts a new document column. The fit block remains the independent allocation for %, Q, F, clipping, padding, margins and spacers. The \* command scales the entire fit block (including inner padding and contents), reserving the correct space before the next glyph; intentional scaling changes geometry without proportionally stretching pen thickness. Drag the divider, zoom independently of the composition, and download a standalone vector SVG. The Notation dialog is an expandable command/effect table with minimal abstract SVG diagrams. The separate Variants dialog shows all authored word, enclosure, cartouche and punctuation artwork, indexed using actual X lookups and excluding syllables.
 
 ## Run locally
 
@@ -36,18 +36,18 @@ oXH sonaV e[sina].
 
 ## Automatic geometry and overrides
 
-| Control | Effect |
-| --- | --- |
-| `&0` / `&1` / `&1/60` | Original rectangular fitting / automatic contour fitting / automatic fitting with maximum infix scale of 60%. Applies to an enclosing frame, not its sibling cursor. |
-| `#68`, `#100` | Pen weight as percentage of original source (68 default, 100 original; 20–150 allowed). Inherited by descendants unless overridden. Explicit pen weight bypasses the tiny-glyph safeguard. |
-| `\|0`, `\|74`, `\|100` | Original frame body, default rounding, maximum rounding. Only applies to frame bodies with a derived white face; inherited through groups. |
-| `\0`, `\50`, `\100` | No automatic lane span / halfway fit / full prior lane fit. Default 100 for an eligible incoming frame at the start of a new lane. Bare glyphs and explicitly sized blocks never span. |
-| `^0` / `^100` | Rigid outline / full strength of automatic local deformation. Default is 50% strength; automatic edge bending is accepted only if it improves contact with negligible movement. On a group, sets the default for its immediate children. |
-| `^left/top/right/bottom` | Four explicit normalized edge displacements, in percent (−12 to +12). Positive pulls the middle of that edge inward, negative extends it. Locks all four edges; only a single vector glyph or frame supports this form. |
-| `C90` / `C0/90` | Orient the defined primary head, neck, foot or vowel independently of the capsule and infixes; the angle is an absolute local bearing, clockwise from the top. Index 0 names the primary component. |
-| `Xn` | Select an authored artwork variant. Without X, every enclosure uses X0 regardless of its contents or aspect ratio. |
+| Control                                        | Effect                                                                                                                                                                                                                                                                               |
+| ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `&0` / `&1` / `&1/60`                          | Original rectangular fitting / automatic contour fitting / automatic fitting with maximum infix scale of 60%. Applies to an enclosing frame, not its sibling cursor.                                                                                                                 |
+| `#68`, `#100`                                  | Pen weight as percentage of original source (68 default, 100 original; 20–150 allowed). Inherited by descendants unless overridden. Explicit pen weight bypasses the tiny-glyph safeguard.                                                                                           |
+| `\|0`, `\|74`, `\|100`                         | Original frame body, default rounding, maximum rounding. Only applies to frame bodies with a derived white face; inherited through groups.                                                                                                                                           |
+| `\0`, `\50`, `\100`                            | No automatic lane span / halfway fit / full prior lane fit. Default 100 for an eligible incoming frame at the start of a new lane. Bare glyphs and explicitly sized blocks never span.                                                                                               |
+| `^0` / `^100`                                  | Rigid outline / full strength of automatic local deformation. Default is 50% strength; automatic edge bending is accepted only if it improves contact with negligible movement. On a group, sets the default for its immediate children.                                             |
+| `^left/top/right/bottom`                       | Four explicit normalized edge displacements, in percent (−12 to +12). Positive pulls the middle of that edge inward, negative extends it. Locks all four edges; only a single vector glyph or frame supports this form.                                                              |
+| `C90` / `C0/90`                                | Orient the defined primary head, neck, foot or vowel independently of the capsule and infixes; the angle is an absolute local bearing, clockwise from the top. Index 0 names the primary component.                                                                                  |
+| `Xn`                                           | Select an authored artwork variant. Without X, every enclosure uses X0 regardless of its contents or aspect ratio.                                                                                                                                                                   |
 | `*`, `%`, `F`, `Q`, `R`, `@`, `++`, `+++`, `Z` | Existing geometry/layer overrides retain their meaning. Explicit allocation/position reserves the relevant slot, explicit scale prevents automatic outward expansion. Child scale or fit constrains enclosure size; explicit child translation/alignment constrains infix centering. |
-| `+n` | Fixed gap in the local group (including `+0`); disables automatic placement/deformation of the group's members unless four manual edge values are specified. On a terminal punctuation mark it sets the gap to the body, e.g. `.+0^0*100/65`. |
+| `+n`                                           | Fixed gap in the local group (including `+0`); disables automatic placement/deformation of the group's members unless four manual edge values are specified. On a terminal punctuation mark it sets the gap to the body, e.g. `.+0^0*100/65`.                                        |
 
 Automatic geometry optimizes only the new block. The nested contents of an edited enclosing parent can refit to that parent; independently committed sibling geometry never reflows. Styling is not an instruction to move previously placed words. The new-lane frame may grow into available lane extent; it does not resize preceding words, and later words cannot change that allocation. The four edge controls are a bounded mesh approximation, not independent head rotation (use `C` for that). The phonetic capsule has contour fitting but does not support the authored-glyph edge warp.
 
@@ -55,40 +55,40 @@ Automatic geometry optimizes only the new block. The nested contents of an edite
 
 The feature modules communicate through the types in `src/contracts.ts`; the only runtime compositions happen at `engine.ts`, `layout.ts`, and `ui.ts`. UI state is not part of the rendering engine.
 
-| Component | Responsibility |
-| --- | --- |
-| `parser.ts` | Recoverable source syntax → unpositioned abstract tree. |
-| `commands.ts` | Command schema, validation, and normalized options. |
-| `glyphs.ts` | Catalog lookup, syllabification, alternative selection; implements GlyphResolver. |
-| `representation.ts`, `artwork.ts` | Word, phonetic, spacer, punctuation lookups and asset-to-content adaptation. |
-| `arrangement.ts` | Pure scope-local cursor / clockwise / overlay / free / anchor slot planning. |
-| `geometry.ts`, `blocks.ts` | Layout sizes, fit, explicit padding/margin, transformations, bounds. |
-| `spacing.ts` | Fixed gap policy for explicit arrangements and reserved fit allocations. |
-| `contours.ts` | Sample transformed source silhouettes and interior ink from compact derived masks. |
-| `fit-reservation.ts` | Identifies explicit fit regions that retain manual placement, and exposes the painted contour. |
-| `docking-grid.ts` | Cached scanline edges and protected-interior collision cost for both paint orders. |
-| `docking.ts` | Incremental bounded 2D docking against committed neighboring contours; evaluates geometry candidates and commits only the selected incoming shape. |
-| `deformation.ts` | Smooth bounded edge mesh, inverse map, geometry bounds and candidate parameters. |
-| `pen-style.ts` | Pen factor and explicit miniature-stroke safeguard. |
-| `frame-style.ts`, `shape-map.ts` | Independent smooth frame rounding and shared forward/inverse mapping adapter. |
-| `lane-span.ts` | Bounded allocation of incoming frames across a completed lane. |
-| `enclosure-fit.ts` | Connected safe interior extraction and constrained silhouette-fitting search. |
-| `punctuation-fit.ts` | Independent sentence-ending band docking and optional small curvature. |
-| `lane-groups.ts` | Normalizes plain explicit row/column lane groups into equivalent flat cursor layout. |
-| `layer-choice.ts` | Pure incremental painter insertion with explicit-layer constraints. |
-| `overlap-order.ts` | Incremental painter-order optimization, independent of positioning and honoring Z. |
-| `groups.ts`, `scene.ts` | Group composition, local paint order and sibling masks. |
-| `enclosures.ts` | Frame/content placement and phonetic capsule fitting. |
-| `document.ts` | Physical source line columns, sentence boundaries, punctuation bands. |
-| `layout.ts` | Composition wiring using shared interfaces; no SVG serialization or DOM. |
-| `capsule-shape.ts` | Shared domed phonetic capsule outline, protected basal stroke and aspect-aware geometry. |
-| `svg.ts` | Pure scene graph → inline, portable vector SVG. |
-| `ink.ts`, `affine.ts` | Constant-radius vector ink reconstruction under nested transforms. |
-| `engine.ts` | Public compile function (AST, scene graph, SVG, diagnostics). |
-| `ui.ts`, `splitter.ts`, `zoom.ts` | Browser adapter; resizing and zoom are independent UI modules. |
-| `notation-reference.ts`, `notation-diagrams.ts`, `reference-ui.ts` | Expandable command explanations and independent abstract diagrams. |
-| `variant-catalog.ts`, `variants-ui.ts` | Read-only catalog of original non-syllabic artwork mapped to actual X lookups. |
-| `index.html`, `styles.css` | Semantic markup and independent styling. No embedded CSS or JS. |
+| Component                                                          | Responsibility                                                                                                                                     |
+| ------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `parser.ts`                                                        | Recoverable source syntax → unpositioned abstract tree.                                                                                            |
+| `commands.ts`                                                      | Command schema, validation, and normalized options.                                                                                                |
+| `glyphs.ts`                                                        | Catalog lookup, syllabification, alternative selection; implements GlyphResolver.                                                                  |
+| `representation.ts`, `artwork.ts`                                  | Word, phonetic, spacer, punctuation lookups and asset-to-content adaptation.                                                                       |
+| `arrangement.ts`                                                   | Pure scope-local cursor / clockwise / overlay / free / anchor slot planning.                                                                       |
+| `geometry.ts`, `blocks.ts`                                         | Layout sizes, fit, explicit padding/margin, transformations, bounds.                                                                               |
+| `spacing.ts`                                                       | Fixed gap policy for explicit arrangements and reserved fit allocations.                                                                           |
+| `contours.ts`                                                      | Sample transformed source silhouettes and interior ink from compact derived masks.                                                                 |
+| `fit-reservation.ts`                                               | Identifies explicit fit regions that retain manual placement, and exposes the painted contour.                                                     |
+| `docking-grid.ts`                                                  | Cached scanline edges and protected-interior collision cost for both paint orders.                                                                 |
+| `docking.ts`                                                       | Incremental bounded 2D docking against committed neighboring contours; evaluates geometry candidates and commits only the selected incoming shape. |
+| `deformation.ts`                                                   | Smooth bounded edge mesh, inverse map, geometry bounds and candidate parameters.                                                                   |
+| `pen-style.ts`                                                     | Pen factor and explicit miniature-stroke safeguard.                                                                                                |
+| `frame-style.ts`, `shape-map.ts`                                   | Independent smooth frame rounding and shared forward/inverse mapping adapter.                                                                      |
+| `lane-span.ts`                                                     | Bounded allocation of incoming frames across a completed lane.                                                                                     |
+| `enclosure-fit.ts`                                                 | Connected safe interior extraction and constrained silhouette-fitting search.                                                                      |
+| `punctuation-fit.ts`                                               | Independent sentence-ending band docking and optional small curvature.                                                                             |
+| `lane-groups.ts`                                                   | Normalizes plain explicit row/column lane groups into equivalent flat cursor layout.                                                               |
+| `layer-choice.ts`                                                  | Pure incremental painter insertion with explicit-layer constraints.                                                                                |
+| `overlap-order.ts`                                                 | Incremental painter-order optimization, independent of positioning and honoring Z.                                                                 |
+| `groups.ts`, `scene.ts`                                            | Group composition, local paint order and sibling masks.                                                                                            |
+| `enclosures.ts`                                                    | Frame/content placement and phonetic capsule fitting.                                                                                              |
+| `document.ts`                                                      | Physical source line columns, sentence boundaries, punctuation bands.                                                                              |
+| `layout.ts`                                                        | Composition wiring using shared interfaces; no SVG serialization or DOM.                                                                           |
+| `capsule-shape.ts`                                                 | Shared domed phonetic capsule outline, protected basal stroke and aspect-aware geometry.                                                           |
+| `svg.ts`                                                           | Pure scene graph → inline, portable vector SVG.                                                                                                    |
+| `ink.ts`, `affine.ts`                                              | Constant-radius vector ink reconstruction under nested transforms.                                                                                 |
+| `engine.ts`                                                        | Public compile function (AST, scene graph, SVG, diagnostics).                                                                                      |
+| `ui.ts`, `splitter.ts`, `zoom.ts`                                  | Browser adapter; resizing and zoom are independent UI modules.                                                                                     |
+| `notation-reference.ts`, `notation-diagrams.ts`, `reference-ui.ts` | Expandable command explanations and independent abstract diagrams.                                                                                 |
+| `variant-catalog.ts`, `variants-ui.ts`                             | Read-only catalog of original non-syllabic artwork mapped to actual X lookups.                                                                     |
+| `index.html`, `styles.css`                                         | Semantic markup and independent styling. No embedded CSS or JS.                                                                                    |
 
 Assets are vendored locally. The generated catalog embeds original paths (no external links in exported SVG). Updating the catalog is separate from application compilation. Run `python3 scripts/prepare-assets.py` then `python3 scripts/prepare-ink.py` `python3 scripts/prepare-contours.py` and `python3 scripts/prepare-faces.py` only when changing vector assets (requires Pillow, Inkscape, NumPy, SciPy, scikit-image 0.26 and svgpathtools). The ink step creates smoothed variable-radius medial-axis metadata, and the contour step creates 48×48 optical layout masks; the faces step flattens original white fills for nonlinear vector warping. Original path art is kept and used verbatim when native-size and rigid. Asset source: [sumpygump/sitelen-sitelen](https://github.com/sumpygump/sitelen-sitelen), commit `09073a9cc7b05b7379d8843961682963f992b563`, vector art by jan Same, glyph system by Jonathan Gabel. Original MIT license and source README in `assets/`. Interface inspired by [Olaf Janssen's renderer](https://olafjanssen.github.io/sitelen-sitelen-renderer/); no renderer implementation copied.
 
@@ -101,6 +101,7 @@ Open **Gallery** in the editor. The 34 examples are rendered from their own anno
 Frame envelopes can be set with `$92/120` (default minimum size / multi-infix cross extent), or disabled independently with `$0`. The incoming-only span is controlled with `\0` through `\100`; explicit `*` overrides span for the current block. See `decisions.md` for the layout choices and limits.
 
 ### Component-by-component reference check (v13)
+
 Run `npm test` for all 34 hand-marked reference geometry cases and renderer regression tests. The target bounds live in `assets/gallery-targets.json` and are review-only; the renderer does not load them. `npm run gallery:check` writes independent visual sheets for both adjusted and unscaled inputs. Periods and la now scale from a committed body by default, and explicit scaling continues to override them. Short side frames dock to both edges of a completed group without moving it.
 
 ### Tune the defaults
