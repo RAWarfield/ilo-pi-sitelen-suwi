@@ -1,0 +1,22 @@
+{
+  "name": "sitelen-sitelen-editor",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A browser-local TypeScript application for composing sitelen sitelen using the annotated Toki Pona notation developed in the referenced conversation. Type on the left; SVG updates on the right. The first cursor H or V determines row or column layout (default V); its state persists within the level. Fit blocks have no default padding. H/V supplies the nominal lane and direction; each incoming glyph is docked against the already placed neighbors on both axes using both sides’ actual contours. Earlier glyphs stay fixed. A local `+` command explicitly overrides docking with a fixed gap. Overlapping glyphs use adaptive paint order unless the author specifies `Z`. Filled containers retain the size of the unframed composition; their infixes now fit the actual connected interior, keeping a 75% nominal scale for broad frames and reclaiming useful asymmetric space in narrow frames while limiting final rendered distortion and preserving physical clearance. Incoming glyphs may bend locally at their facing edges, and sentence-ending punctuation docks against the full lower silhouette instead of a single closest point. A lighter document-unit pen, gently rounded frame bodies, optional lane-spanning frames, and shallower punctuation give a less tiled default style. Pen thickness stays constant under ordinary stretching; very tiny default glyphs receive a readability safeguard. Each glyph stays its own size, and a source newline starts a new document column. The fit block remains the independent allocation for %, Q, F, clipping, padding, margins and spacers. The * command scales the entire fit block (including inner padding and contents), reserving the correct space before the next glyph; intentional scaling changes geometry without proportionally stretching pen thickness. Drag the divider, zoom independently of the composition, and download a standalone vector SVG. The Notation dialog is an expandable command/effect table with minimal abstract SVG diagrams. The separate Variants dialog shows all authored word, enclosure, cartouche and punctuation artwork, indexed using actual X lookups and excluding syllables.",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "build": "tsc && node scripts/copy-static.mjs",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "start": "python3 -m http.server 8000 -d dist",
+    "gallery:check": "npm run build && node scripts/render-gallery.mjs adjusted && python scripts/compare-gallery.py adjusted && node scripts/render-gallery.mjs structural && python scripts/compare-gallery.py structural"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

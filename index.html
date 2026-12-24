@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Compose sitelen sitelen with annotated Toki Pona and live SVG output.">
+<title>o sitelen lon nasin sina!</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="editor-page">
+<header class="topbar">
+  <h1>o sitelen lon nasin sina!</h1>
+  <div class="actions"><a class="gallery-link" href="gallery.html">Layout Tuner</a><button type="button" data-theme-toggle aria-pressed="false">Night mode</button><button id="reference" type="button">Notation</button><button id="variant-reference" type="button">Variants</button><button id="download" type="button" disabled>Download SVG</button></div>
+</header>
+<main class="workspace" id="workspace">
+  <section class="editor" aria-labelledby="source-heading">
+    <div class="pane-header"><h2 id="source-heading">Text</h2><span id="status" role="status">Loading glyphs…</span></div>
+    <label class="sr-only" for="source">Annotated Toki Pona</label>
+    <textarea id="source" spellcheck="false" autocorrect="off" autocapitalize="off" placeholder="Type Toki Pona here…">(tenpoQ1;12 ni~0%1/1F1=1/0)B90/270*90V la*100/80@0/-6 (mi&amp;&amp;&gt;1Z0H paliZ1@-8/0)*90V e[ilo]&amp;1/85|65$100/120\93#72.@0/-8 (_*180/90 pali*87@-43/0 liXR135*145/95@30/0Z-1)D3V (pini%1/1F2Y1H ala@0/0)*90.+-8
+_
+(kepekenH ona)*120V la*100/80&amp;&amp;0 jan*155+++0/4Z2 liX2[kenH sitelenV eX3[sitelenH suwi]&amp;1/82]++2*108/85|85^0&amp;&amp;&gt;1@0/-15
+(kepekenH ilo)*120V (piX*98H nena&amp;&amp;0)*105 (sitelenH kiwen&amp;&amp;0)*107 lon[nasinV ale]C70*140/140@0/-29^0/3/0/0.+-50</textarea>
+    <div id="diagnostics" class="diagnostics" aria-live="polite" hidden></div>
+  </section>
+  <div id="divider" role="separator" aria-label="Resize text and preview" aria-orientation="vertical" aria-valuemin="20" aria-valuemax="80" aria-valuenow="45" tabindex="0"><span></span></div>
+  <section class="preview" aria-labelledby="preview-heading">
+    <div class="pane-header">
+      <h2 id="preview-heading">SVG output</h2>
+      <div class="zoom" aria-label="Preview zoom">
+        <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+        <input type="range" id="zoom" min="25" max="300" value="100" step="5" aria-label="Zoom percentage">
+        <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+        <button type="button" id="zoom-reset" aria-label="Reset zoom">100%</button>
+        <button type="button" id="zoom-fit">Fit</button>
+      </div>
+    </div>
+    <div id="viewport" class="viewport"><div id="output" class="output" aria-live="off"></div></div>
+  </section>
+</main>
+<footer><span>Credits: Script Creation <a href="https://jonathangabel.com/toki-pona/" target="_blank" rel="noopener">Jonathan Gabel</a> • Vectorization <a href="https://github.com/sumpygump/sitelen-sitelen" target="_blank" rel="noopener">jan Same</a> • Preceding Work <a href="https://olafjanssen.github.io/sitelen-sitelen-renderer/" target="_blank" rel="noopener">Olaf Janssen</a></span><span>Local editor</span></footer>
+<dialog id="help" aria-labelledby="notation-title">
+  <div class="dialog-header"><h2 id="notation-title">Notation</h2><button type="button" id="close-help" aria-label="Close notation">Close</button></div>
+  <div class="notation-intro">
+    <p>Write commands immediately after the word or block they affect, followed by any parameters. Commands are case-insensitive, but I prefer capitals for legibility.</p>
+    <p>Use a semicolon (<code>;</code>) instead of a period (<code>.</code>) for the decimal point. For example, use <code>12;5</code> instead of <code>12.5</code>. The period (<code>.</code>) is reserved for the glyph at the end of a sentence. Use a slash (<code>/</code>) to separate an ordered pair <code>(x, y)</code>, with <code>x</code> first and <code>y</code> second. Other commands with multiple parameters also use a slash (<code>/</code>) to separate parameters.</p>
+  </div>
+  <table class="notation-table"><thead><tr><th scope="col">Command</th><th scope="col">Effect</th><th scope="col"><span class="sr-only">Details</span></th></tr></thead><tbody id="commands"></tbody></table>
+</dialog>
+<dialog id="variant-help" aria-labelledby="variant-title">
+  <div class="dialog-header"><h2 id="variant-title">Variants</h2><button type="button" id="close-variants" aria-label="Close variants">Close</button></div>
+  <div class="variant-tools"><label for="variant-search">Find glyph</label><input type="search" id="variant-search" placeholder="e.g. tawa"><span id="variant-status" role="status">Loading glyphs…</span></div>
+  <div id="variant-list" class="variant-grid" aria-label="Word and enclosure glyph forms"></div>
+</dialog>
+<script type="module" src="js/theme.js"></script>
+<script type="module" src="js/ui.js"></script>
+</body>
+</html>

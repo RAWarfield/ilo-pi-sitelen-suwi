@@ -1,0 +1,240 @@
+[
+  {
+    "id": "01",
+    "sentence": "nasin pona li mute.",
+    "input": "nasinH ponaV li[mute*85/100].",
+    "note": "The subject pair shares the top row; the smaller mute fills the single li body below. The closing band touches the lower frame.",
+    "structural": "nasinH ponaV li[mute]."
+  },
+  {
+    "id": "02",
+    "sentence": "ante li kama.",
+    "input": "(anteV li[kama])*135/100.",
+    "note": "Ante and the li/kama frame have nearly matching widths and row heights; the entire group is explicitly widened.",
+    "structural": "(anteV li[kama])."
+  },
+  {
+    "id": "03",
+    "sentence": "mi pona e ale mi la, mi pona e mi.",
+    "input": "(miH ponaV e[aleH mi])*100/85V laV (miH ponaV e[mi]).*95/100",
+    "note": "Both clauses have a two-word top row and e underneath. The la band separates them; the final mi remains contained.",
+    "structural": "(miH ponaV e[aleH mi])V laV (miH ponaV e[mi])."
+  },
+  {
+    "id": "04",
+    "sentence": "ike li kama.",
+    "input": "(ikeV li[kama])*135/100.",
+    "note": "Ike and the kama predicate stack in two similarly wide blocks; the whole group is widened.",
+    "structural": "(ikeV li[kama])."
+  },
+  {
+    "id": "05",
+    "sentence": "ale li jo e tenpo.",
+    "input": "aleH li[jo]*120/100V e[tenpo].*95/100",
+    "note": "Ale and li[jo] occupy the first row; e[tenpo] fills the width below with a large infix.",
+    "structural": "aleH li[jo]V e[tenpo]."
+  },
+  {
+    "id": "06",
+    "sentence": "ale li pona.",
+    "input": "ale*85/100V li[pona].",
+    "note": "Two stacked glyph blocks share a column; ale is slightly narrower, and pona fills the lower frame.",
+    "structural": "aleV li[pona]."
+  },
+  {
+    "id": "07",
+    "sentence": "sitelen ante li pona tawa jan ante.",
+    "input": "sitelenH ante*90/100V li[pona]V tawa[janH ante]*100/120.*100/135",
+    "note": "Two upper words, a single predicate below, then a top-head tawa containing jan and ante in a horizontal pair. The head tucks toward the preceding row.",
+    "structural": "sitelenH anteV li[pona]V tawa[janH ante]."
+  },
+  {
+    "id": "08",
+    "sentence": "sina pana e ike la sina kama jo e ike.",
+    "input": "(sina*115/100H panaV e[ike])V laV (sinaH (kamaV jo*80/100)*85/60V e[ike*115/100])*115/100.",
+    "note": "Two clauses with the same broad structure; the lower kama/jo pair is vertically grouped beside sina. The first glyph remains anchored, so the reference’s initial left inset is not reproduced.",
+    "structural": "(sinaH panaV e[ike])V laV (sinaH (kamaV jo)V e[ike])."
+  },
+  {
+    "id": "09",
+    "sentence": "suno li lon poka pimeja.",
+    "input": "suno*100/90V li[lon[pokaH pimeja]]*100/145.*100/95",
+    "note": "Suno anchors the upper left, the prepositional head occupies the upper right, and poka/pimeja sit side by side within the shared lower body.",
+    "structural": "sunoV li[lon[pokaH pimeja]]."
+  },
+  {
+    "id": "10",
+    "sentence": "o olin e jan poka.",
+    "input": "oXH olinV e[janH poka].*85/100",
+    "note": "O and olin sit abreast; the lower e contains comparable left/right words. The terminal band is explicitly narrowed.",
+    "structural": "oXH olinV e[janH poka]."
+  },
+  {
+    "id": "11",
+    "sentence": "jan li sewi mute. mani li sewi lili.",
+    "input": "jan*100/140H li[sewiV mute]*75/100. mani*105/135H li[sewiV lili]*82/100.",
+    "note": "Two separate two-column sentences. Jan/mani are sized to align with the height of the adjacent vertical predicates; each ends in its own band.",
+    "structural": "janH li[sewiV mute]. maniH li[sewiV lili]."
+  },
+  {
+    "id": "12",
+    "sentence": "jan lili li sona ala e ike.",
+    "input": "((jan*100/155V lili)H li[sonaV ala]*85/100)V e[ike]*190/100.",
+    "note": "Jan/lili form the left vertical pair, sona/ala form the right predicate, then the full-width e[ike] closes the two-column group.",
+    "structural": "((janV lili)H li[sonaV ala])V e[ike]."
+  },
+  {
+    "id": "13",
+    "sentence": "utala li ike.",
+    "input": "(utalaV li[ike])*135/100.",
+    "note": "Utala sits above a similarly wide li/ike block; the complete stack is widened.",
+    "structural": "(utalaV li[ike])."
+  },
+  {
+    "id": "14",
+    "sentence": "mi weka e ike jan la mi weka e ike mi.",
+    "input": "((miV weka)H e[ikeV jan])V laV ((miV weka)H e[ikeV mi])*100/80.",
+    "note": "Two clauses, each with two vertically stacked left words and two vertically stacked right infixes. La separates the clauses.",
+    "structural": "((miV weka)H e[ikeV jan])V laV ((miV weka)H e[ikeV mi])."
+  },
+  {
+    "id": "15",
+    "sentence": "lupo meli li mama ale.",
+    "input": "lupaH meliV li[mamaH ale].",
+    "note": "The first pair sits over a single li frame containing the second pair. The reference caption says lupo; the dictionary spelling is lupa.",
+    "structural": "lupaH meliV li[mamaH ale]."
+  },
+  {
+    "id": "16",
+    "sentence": "palisa li lawa e mije.",
+    "input": "palisa*110/80V li[lawa*100/85]*115/100V e[mije]*120/80.",
+    "note": "Palisa, li[lawa], and e[mije] form a compact vertical column. The inner lawa and envelope are explicitly proportioned.",
+    "structural": "palisaV li[lawa]V e[mije]."
+  },
+  {
+    "id": "17",
+    "sentence": "meli li nasa e mije.",
+    "input": "meli*120/100V li[nasa]*135/100V e[mije]*140/100.*95/100",
+    "note": "Meli, li[nasa], and e[mije] stack in a common-width column.",
+    "structural": "meliV li[nasa]V e[mije]."
+  },
+  {
+    "id": "18",
+    "sentence": "sin en ante li sin e lawa li pana e sona.",
+    "input": "(sinR90*100/107H enH ante)V (li[sinR90]*100/92H e[lawa])*115/100V (li[pana]H e[sona]).*100/90",
+    "note": "Both sin glyphs are rotated clockwise 90° so their heads face up. The three rows remain explicitly grouped.",
+    "structural": "(sinR90H enH ante)V (li[sinR90]H e[lawa])V (li[pana]H e[sona])."
+  },
+  {
+    "id": "19",
+    "sentence": "jan sona li jan nasa.",
+    "input": "jan*100/135H sona*100/120V li[janH nasa].",
+    "note": "Jan and sona form a matched tall upper row; the lower predicate contains a horizontal pair in the same width.",
+    "structural": "janH sonaV li[janH nasa]."
+  },
+  {
+    "id": "20",
+    "sentence": "weka lili li pona tawa lawa.",
+    "input": "weka*89/90H liliR90*92/96V li[pona]*120/91V tawaX0[lawa*85/101@5/0]*165/100.*94/80",
+    "note": "Lili is rotated clockwise 90°; tawa uses the top-head X0 variant without rotating lawa. The adjusted input offsets lawa a little right.",
+    "structural": "wekaH liliR90V li[pona]V tawaX0[lawa]."
+  },
+  {
+    "id": "21",
+    "sentence": "wile sona li mute e sona.",
+    "input": "wileH sonaV li[mute]V e[sona].*95/85",
+    "note": "A first row of two words, then separate full-width li and e frames. The terminal band is narrowed slightly.",
+    "structural": "wileH sonaV li[mute]V e[sona]."
+  },
+  {
+    "id": "22",
+    "sentence": "o sona ala. o pali.",
+    "input": "oXH (sona*100/65V ala*100/40). oXH pali.",
+    "note": "Two sentences: o beside a reduced vertical sona/ala pair, followed by o beside pali. Both sentences have separate bands.",
+    "structural": "oXH (sonaV ala). oXH pali."
+  },
+  {
+    "id": "23",
+    "sentence": "sona pona li sona sewi ala. ona li sona mute ale.",
+    "input": "sonaH ponaV li[sonaH sewiH ala]*75. ona*205/80V li[(sonaV mute)H ale*100/165]*109/68.",
+    "note": "Three infixes in the first li frame; a broad ona in the second sentence above a predicate containing a vertical left pair and a tall ale on the right.",
+    "structural": "sonaH ponaV li[sonaH sewiH ala]. onaV li[(sonaV mute)H ale]."
+  },
+  {
+    "id": "24",
+    "sentence": "o sona e sina.",
+    "input": "oXH sonaV e[sina].",
+    "note": "The two upper words fill a row; e[sina] spans it below, with the infix filling its safe interior.",
+    "structural": "oXH sonaV e[sina]."
+  },
+  {
+    "id": "25",
+    "sentence": "pali li pana e sona.",
+    "input": "(pali*115/85V li[pana*115])*100/95H e[sona]*145/170.*100/70",
+    "note": "Pali overlaps the left predicate’s upper contour, with pana below it; the right e is shortened and aligned to the fixed stack’s bottom.",
+    "structural": "(paliV li[pana])H e[sona]."
+  },
+  {
+    "id": "26",
+    "sentence": "nasin mani li ike.",
+    "input": "nasinH mani*80/100V li[ike].",
+    "note": "Nasin and mani share the top row; a spanning li[ike] sits below. Mani is narrowed to balance the pair.",
+    "structural": "nasinH maniV li[ike]."
+  },
+  {
+    "id": "27",
+    "sentence": "toki pona li toki pona.",
+    "input": "tokiH ponaV li[tokiH pona]*100/80.",
+    "note": "The same horizontal pair appears above and inside li; the lower row is compressed to match its proportions.",
+    "structural": "tokiH ponaV li[tokiH pona]."
+  },
+  {
+    "id": "28",
+    "sentence": "toki li pona.",
+    "input": "tokiV li[pona]*100/85.",
+    "note": "Two vertically arranged blocks with comparable widths. The lower frame is slightly shortened.",
+    "structural": "tokiV li[pona]."
+  },
+  {
+    "id": "29",
+    "sentence": "jo ijo li ike e jan.",
+    "input": "(joH ijoV li[ike])H e[jan]*135/165.",
+    "note": "Jo/ijo and li[ike] form the left group; the shorter right e aligns to the group’s lower edge without changing the group.",
+    "structural": "(joH ijoV li[ike])H e[jan]."
+  },
+  {
+    "id": "30",
+    "sentence": "o pana e pona tawa ma.",
+    "input": "(oXH panaV e[pona]*185/120)H tawa[ma]*150/210.*100/110",
+    "note": "The left two-row composition is fixed first. E and the right tawa are explicitly proportioned, preserving the requested tawa[ma]*150/210 scale. The first o remains top-left anchored (unlike the inset o in the hand drawing).",
+    "structural": "(oXH panaV e[pona])H tawa[ma]."
+  },
+  {
+    "id": "31",
+    "sentence": "telo li pona.",
+    "input": "(teloV li[pona*100/110])*170/100.",
+    "note": "Two broad horizontal glyph blocks form a vertical stack. The whole group is explicitly widened.",
+    "structural": "(teloV li[pona])."
+  },
+  {
+    "id": "32",
+    "sentence": "lape li pona.",
+    "input": "(lapeV li[pona]*100/85).",
+    "note": "Lape and li[pona] stack in a vertical column; the frame is shortened slightly.",
+    "structural": "(lapeV li[pona])."
+  },
+  {
+    "id": "33",
+    "sentence": "wawa li lon insa.",
+    "input": "wawa*135/80V li[lon[insaR25]]*100/75.",
+    "note": "Insa rotates clockwise 25° to approximately level the internal bands. The adjusted outer frame scale restores its proportions.",
+    "structural": "wawaV li[lon[insaR25]]."
+  },
+  {
+    "id": "34",
+    "sentence": "pilin pona li pana e sitelen pona.",
+    "input": "pilinH ponaV li[pana]V e[sitelenH pona]*114/100.*100/105",
+    "note": "The upper pair, a compact middle li/pana, and a full-width bottom e containing a second pair form three rows.",
+    "structural": "pilinH ponaV li[pana]V e[sitelenH pona]."
+  }
+]

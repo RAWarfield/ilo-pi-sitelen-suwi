@@ -1,0 +1,2777 @@
+{
+  "containers": {
+    "cartouche-round-double": {
+      "source": "cartouche-round-double|904536984",
+      "components": [
+        {
+          "role": "foot",
+          "bearing": 180,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.825,
+          "sharedPaths": [
+            0,
+            1
+          ],
+          "paths": []
+        }
+      ]
+    },
+    "cartouche-round-vertical": {
+      "source": "cartouche-round-vertical|207871162",
+      "components": [
+        {
+          "role": "foot",
+          "bearing": 180,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.825,
+          "sharedPaths": [
+            0,
+            1
+          ],
+          "paths": []
+        }
+      ]
+    },
+    "cartouche-round": {
+      "source": "cartouche-round|1917883618",
+      "components": [
+        {
+          "role": "foot",
+          "bearing": 180,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.69,
+          "sharedPaths": [
+            0,
+            1
+          ],
+          "paths": []
+        }
+      ]
+    },
+    "cartouche-square-double": {
+      "source": "cartouche-square-double|3371587708",
+      "components": [
+        {
+          "role": "foot",
+          "bearing": 180,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.825,
+          "sharedPaths": [
+            0,
+            1
+          ],
+          "paths": []
+        }
+      ]
+    },
+    "cartouche-square-vertical": {
+      "source": "cartouche-square-vertical|2438372674",
+      "components": [
+        {
+          "role": "foot",
+          "bearing": 180,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.825,
+          "sharedPaths": [
+            0,
+            1
+          ],
+          "paths": []
+        }
+      ]
+    },
+    "cartouche-square": {
+      "source": "cartouche-square|955608878",
+      "components": [
+        {
+          "role": "foot",
+          "bearing": 180,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.69,
+          "sharedPaths": [
+            0,
+            1
+          ],
+          "paths": []
+        }
+      ]
+    },
+    "colon-double": {
+      "source": "colon-double|710483587",
+      "components": []
+    },
+    "colon-single": {
+      "source": "colon-single|3807888682",
+      "components": []
+    },
+    "comma-double": {
+      "source": "comma-double|2730342014",
+      "components": []
+    },
+    "comma-single": {
+      "source": "comma-single|1582530204",
+      "components": []
+    },
+    "e-double": {
+      "source": "e-double|863123832",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 90,
+          "placement": "edge",
+          "behind": true,
+          "paths": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "e-horizontal": {
+      "source": "e-horizontal|1741959726",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 90,
+          "placement": "edge",
+          "behind": true,
+          "paths": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "e-single": {
+      "source": "e-single|3844014936",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 90,
+          "placement": "edge",
+          "behind": true,
+          "paths": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "e-vertical": {
+      "source": "e-vertical|3131567618",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 90,
+          "placement": "edge",
+          "behind": true,
+          "paths": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "exclamation-double": {
+      "source": "exclamation-double|3797079539",
+      "components": []
+    },
+    "exclamation-single": {
+      "source": "exclamation-single|2278305267",
+      "components": []
+    },
+    "kepeken-single-side": {
+      "source": "kepeken-single-side|2560100025",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 90,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.455,
+          "sharedPaths": [
+            0,
+            1
+          ],
+          "paths": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "kepeken-single": {
+      "source": "kepeken-single|888163560",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.545,
+          "sharedPaths": [
+            0,
+            1
+          ],
+          "paths": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "la-double": {
+      "source": "la-double|3381843124",
+      "components": [
+        {
+          "role": "foot",
+          "bearing": 180,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.86,
+          "sharedPaths": [
+            10,
+            11
+          ],
+          "paths": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    "la-horizontal": {
+      "source": "la-horizontal|2884207099",
+      "components": [
+        {
+          "role": "foot",
+          "bearing": 180,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.74,
+          "sharedPaths": [
+            10,
+            11
+          ],
+          "paths": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    "la-single": {
+      "source": "la-single|1033830361",
+      "components": [
+        {
+          "role": "foot",
+          "bearing": 180,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.79,
+          "sharedPaths": [
+            8,
+            9
+          ],
+          "paths": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "la-vertical": {
+      "source": "la-vertical|2125947551",
+      "components": [
+        {
+          "role": "foot",
+          "bearing": 180,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.86,
+          "sharedPaths": [
+            8,
+            9
+          ],
+          "paths": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "li-double": {
+      "source": "li-double|616327818",
+      "components": []
+    },
+    "li-horizontal": {
+      "source": "li-horizontal|1436328258",
+      "components": []
+    },
+    "li-single": {
+      "source": "li-single|54411086",
+      "components": []
+    },
+    "li-vertical": {
+      "source": "li-vertical|2280701264",
+      "components": []
+    },
+    "lon-horizontal": {
+      "source": "lon-horizontal|1562694431",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 270,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "lon-side-horizontal": {
+      "source": "lon-side-horizontal|1858797010",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 270,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "lon-side-single-side": {
+      "source": "lon-side-single-side|670391281",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 270,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "lon-side-single": {
+      "source": "lon-side-single|1441264473",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "lon-single-side": {
+      "source": "lon-single-side|9787145",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 270,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "lon-single": {
+      "source": "lon-single|2966476179",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "lon-vertical-side": {
+      "source": "lon-vertical-side|1384121050",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "lon-vertical": {
+      "source": "lon-vertical|4291484744",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "o-double-side": {
+      "source": "o-double-side|8919805",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 270,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    "o-double": {
+      "source": "o-double|933750839",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    "o-horizontal": {
+      "source": "o-horizontal|2909636794",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 270,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    "o-narrow-side": {
+      "source": "o-narrow-side|2718106354",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 270,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    "o-single-side": {
+      "source": "o-single-side|2455765226",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 270,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    "o-single": {
+      "source": "o-single|873888163",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    "o-vertical": {
+      "source": "o-vertical|1478993633",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    "ona-small": {
+      "source": "ona-small|2054106170",
+      "components": []
+    },
+    "pi-double": {
+      "source": "pi-double|2162184191",
+      "components": [
+        {
+          "role": "neck",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.115,
+          "sharedPaths": [
+            0,
+            1
+          ],
+          "paths": [
+            2
+          ]
+        }
+      ]
+    },
+    "pi-horizontal": {
+      "source": "pi-horizontal|3639981379",
+      "components": [
+        {
+          "role": "neck",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.18,
+          "sharedPaths": [
+            0,
+            1
+          ],
+          "paths": [
+            2
+          ]
+        }
+      ]
+    },
+    "pi-single-up": {
+      "source": "pi-single-up|2500108687",
+      "components": [
+        {
+          "role": "neck",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.18,
+          "sharedPaths": [
+            0,
+            1
+          ],
+          "paths": [
+            2
+          ]
+        }
+      ]
+    },
+    "pi-single": {
+      "source": "pi-single|3996687442",
+      "components": [
+        {
+          "role": "neck",
+          "bearing": 270,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.19,
+          "sharedPaths": [
+            0,
+            1
+          ],
+          "paths": [
+            2
+          ]
+        }
+      ]
+    },
+    "pi-vertical": {
+      "source": "pi-vertical|2189009532",
+      "components": [
+        {
+          "role": "neck",
+          "bearing": 270,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.5,
+          "sharedPaths": [
+            0,
+            1
+          ],
+          "paths": [
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "point-double": {
+      "source": "point-double|2501238346",
+      "components": []
+    },
+    "point-single": {
+      "source": "point-single|888359629",
+      "components": []
+    },
+    "poka-horizontal": {
+      "source": "poka-horizontal|2918777250",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 270,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.25,
+          "sharedPaths": [
+            0,
+            1
+          ],
+          "paths": [
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    "poka-single-side": {
+      "source": "poka-single-side|4279127464",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 270,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.36,
+          "sharedPaths": [
+            0,
+            1
+          ],
+          "paths": [
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    "poka-single": {
+      "source": "poka-single|1304627224",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.36,
+          "sharedPaths": [
+            0,
+            1
+          ],
+          "paths": [
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    "poka-vertical": {
+      "source": "poka-vertical|1443282456",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.25,
+          "sharedPaths": [
+            0,
+            1
+          ],
+          "paths": [
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    "question-double": {
+      "source": "question-double|4156992520",
+      "components": []
+    },
+    "question-single": {
+      "source": "question-single|2137047344",
+      "components": []
+    },
+    "sama-horizontal": {
+      "source": "sama-horizontal|2404681769",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 270,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.145,
+          "sharedPaths": [
+            8,
+            9
+          ],
+          "paths": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            10
+          ]
+        }
+      ]
+    },
+    "sama-single-side": {
+      "source": "sama-single-side|3322014865",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 270,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.222,
+          "sharedPaths": [
+            8,
+            9
+          ],
+          "paths": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            10
+          ]
+        }
+      ]
+    },
+    "sama-single": {
+      "source": "sama-single|1318333285",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.23,
+          "sharedPaths": [
+            8,
+            9
+          ],
+          "paths": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            10
+          ]
+        }
+      ]
+    },
+    "sama-vertical": {
+      "source": "sama-vertical|2434860980",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.15,
+          "sharedPaths": [
+            8,
+            9
+          ],
+          "paths": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            10
+          ]
+        }
+      ]
+    },
+    "tan-horizontal": {
+      "source": "tan-horizontal|2922546143",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 270,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    "tan-single-side": {
+      "source": "tan-single-side|1083902253",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 270,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    "tan-single": {
+      "source": "tan-single|280901991",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    "tan-vertical": {
+      "source": "tan-vertical|1433246466",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    "tawa-horizontal": {
+      "source": "tawa-horizontal|81861900",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 270,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "tawa-single-side": {
+      "source": "tawa-single-side|241265554",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 270,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "tawa-single": {
+      "source": "tawa-single|4021634396",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "tawa-vertical": {
+      "source": "tawa-vertical|1688494594",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "title-double": {
+      "source": "title-double|2135020684",
+      "components": []
+    },
+    "title-single": {
+      "source": "title-single|2472318823",
+      "components": []
+    }
+  },
+  "syllables": {
+    "a": {
+      "source": "a|245031713",
+      "components": []
+    },
+    "an": {
+      "source": "an|2882495915",
+      "components": []
+    },
+    "e": {
+      "source": "e|990476433",
+      "components": []
+    },
+    "en": {
+      "source": "en|1859006742",
+      "components": []
+    },
+    "i": {
+      "source": "i|3026157875",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 0,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            2
+          ]
+        }
+      ]
+    },
+    "in": {
+      "source": "in|1667232462",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 0,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            6
+          ]
+        }
+      ]
+    },
+    "ja": {
+      "source": "ja|3705915604",
+      "components": []
+    },
+    "jan": {
+      "source": "jan|2796099056",
+      "components": []
+    },
+    "je": {
+      "source": "je|2935237034",
+      "components": []
+    },
+    "jen": {
+      "source": "jen|3042151829",
+      "components": []
+    },
+    "jo": {
+      "source": "jo|1533441696",
+      "components": []
+    },
+    "jon": {
+      "source": "jon|1173166049",
+      "components": []
+    },
+    "ju": {
+      "source": "ju|2078868622",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 225,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    "jun": {
+      "source": "jun|1566052176",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 225,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    "ka": {
+      "source": "ka|3306670605",
+      "components": []
+    },
+    "kan": {
+      "source": "kan|3516292948",
+      "components": []
+    },
+    "ke": {
+      "source": "ke|1367441830",
+      "components": []
+    },
+    "ken": {
+      "source": "ken|3104557338",
+      "components": []
+    },
+    "ki": {
+      "source": "ki|428465404",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 0,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            6
+          ]
+        }
+      ]
+    },
+    "kin": {
+      "source": "kin|2407281349",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 0,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            8
+          ]
+        }
+      ]
+    },
+    "ko": {
+      "source": "ko|2937898638",
+      "components": []
+    },
+    "kon": {
+      "source": "kon|3008071931",
+      "components": []
+    },
+    "ku": {
+      "source": "ku|1054596469",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 0,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "kun": {
+      "source": "kun|4241862316",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 0,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    "la": {
+      "source": "la|1977645407",
+      "components": []
+    },
+    "lan": {
+      "source": "lan|237460573",
+      "components": []
+    },
+    "le": {
+      "source": "le|2992411508",
+      "components": []
+    },
+    "len": {
+      "source": "len|2437889624",
+      "components": []
+    },
+    "li": {
+      "source": "li|4036135748",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 270,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            2
+          ],
+          "subpaths": {
+            "2": [
+              2,
+              3,
+              4
+            ]
+          }
+        }
+      ]
+    },
+    "lin": {
+      "source": "lin|2597098925",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 270,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            7
+          ],
+          "subpaths": {
+            "7": [
+              2,
+              3,
+              4
+            ]
+          }
+        }
+      ]
+    },
+    "lo": {
+      "source": "lo|2107361571",
+      "components": []
+    },
+    "lon": {
+      "source": "lon|1732136253",
+      "components": []
+    },
+    "lu": {
+      "source": "lu|3585968627",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 270,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            2,
+            3
+          ],
+          "subpaths": {
+            "2": [
+              2
+            ]
+          }
+        }
+      ]
+    },
+    "lun": {
+      "source": "lun|2572451869",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 270,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            7,
+            8
+          ],
+          "subpaths": {
+            "7": [
+              2
+            ]
+          }
+        }
+      ]
+    },
+    "ma": {
+      "source": "ma|2810345162",
+      "components": []
+    },
+    "man": {
+      "source": "man|2362931781",
+      "components": []
+    },
+    "me": {
+      "source": "me|796477398",
+      "components": []
+    },
+    "men": {
+      "source": "men|324450170",
+      "components": []
+    },
+    "mi": {
+      "source": "mi|2955829612",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 0,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            3
+          ],
+          "subpaths": {
+            "3": [
+              1,
+              2,
+              3
+            ]
+          }
+        }
+      ]
+    },
+    "min": {
+      "source": "min|3280559441",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 0,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            5
+          ],
+          "subpaths": {
+            "5": [
+              1,
+              2,
+              3
+            ]
+          }
+        }
+      ]
+    },
+    "mo": {
+      "source": "mo|418660137",
+      "components": []
+    },
+    "mon": {
+      "source": "mon|4117509868",
+      "components": []
+    },
+    "mu": {
+      "source": "mu|2289429892",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 0,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            3,
+            4
+          ],
+          "subpaths": {
+            "3": [
+              1
+            ]
+          }
+        }
+      ]
+    },
+    "mun": {
+      "source": "mun|510853206",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 0,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            5,
+            6
+          ],
+          "subpaths": {
+            "5": [
+              1
+            ]
+          }
+        }
+      ]
+    },
+    "na": {
+      "source": "na|3574228735",
+      "components": []
+    },
+    "nan": {
+      "source": "nan|3189519564",
+      "components": []
+    },
+    "ne": {
+      "source": "ne|2319924401",
+      "components": []
+    },
+    "nen": {
+      "source": "nen|3156219822",
+      "components": []
+    },
+    "ni": {
+      "source": "ni|2708864454",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 270,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            2
+          ]
+        }
+      ]
+    },
+    "nin": {
+      "source": "nin|1069702377",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 270,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            4
+          ]
+        }
+      ]
+    },
+    "no": {
+      "source": "no|3829255351",
+      "components": []
+    },
+    "non": {
+      "source": "non|4187179178",
+      "components": []
+    },
+    "nu": {
+      "source": "nu|662154989",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 270,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "nun": {
+      "source": "nun|862995600",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 270,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "o": {
+      "source": "o|2829896079",
+      "components": []
+    },
+    "on": {
+      "source": "on|2521467374",
+      "components": []
+    },
+    "pa": {
+      "source": "pa|2580853229",
+      "components": []
+    },
+    "pan": {
+      "source": "pan|1107475594",
+      "components": []
+    },
+    "pe": {
+      "source": "pe|595482360",
+      "components": []
+    },
+    "pen": {
+      "source": "pen|72026527",
+      "components": []
+    },
+    "pi": {
+      "source": "pi|1501939215",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 180,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            2
+          ],
+          "subpaths": {
+            "2": [
+              2,
+              3,
+              4
+            ]
+          }
+        }
+      ]
+    },
+    "pin": {
+      "source": "pin|2402898011",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 180,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            4
+          ],
+          "subpaths": {
+            "4": [
+              2,
+              3,
+              4
+            ]
+          }
+        }
+      ]
+    },
+    "po": {
+      "source": "po|797656711",
+      "components": []
+    },
+    "pon": {
+      "source": "pon|1579360923",
+      "components": []
+    },
+    "pu": {
+      "source": "pu|3823279660",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 225,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            2,
+            3
+          ],
+          "subpaths": {
+            "2": [
+              2
+            ]
+          }
+        }
+      ]
+    },
+    "pun": {
+      "source": "pun|599587182",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 225,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            4,
+            5
+          ],
+          "subpaths": {
+            "4": [
+              2
+            ]
+          }
+        }
+      ]
+    },
+    "sa": {
+      "source": "sa|604838813",
+      "components": []
+    },
+    "san": {
+      "source": "san|1367732619",
+      "components": []
+    },
+    "se": {
+      "source": "se|2702499103",
+      "components": []
+    },
+    "sen": {
+      "source": "sen|3429160049",
+      "components": []
+    },
+    "si": {
+      "source": "si|2139513194",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 0,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            6
+          ]
+        }
+      ]
+    },
+    "sin": {
+      "source": "sin|2339354104",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 0,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            8
+          ]
+        }
+      ]
+    },
+    "so": {
+      "source": "so|1206863664",
+      "components": []
+    },
+    "son": {
+      "source": "son|1944054409",
+      "components": []
+    },
+    "su": {
+      "source": "su|2308089216",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 0,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "sun": {
+      "source": "sun|1468084552",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 0,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    "ta": {
+      "source": "ta|2780334771",
+      "components": []
+    },
+    "tan": {
+      "source": "tan|1636468616",
+      "components": []
+    },
+    "te": {
+      "source": "te|1727418145",
+      "components": []
+    },
+    "ten": {
+      "source": "ten|843229012",
+      "components": []
+    },
+    "to": {
+      "source": "to|4260554254",
+      "components": []
+    },
+    "ton": {
+      "source": "ton|2940682875",
+      "components": []
+    },
+    "tu": {
+      "source": "tu|1352694602",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 180,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            3,
+            4
+          ],
+          "subpaths": {
+            "3": [
+              1
+            ]
+          }
+        }
+      ]
+    },
+    "tun": {
+      "source": "tun|1931970734",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 180,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            5,
+            6
+          ],
+          "subpaths": {
+            "5": [
+              1
+            ]
+          }
+        }
+      ]
+    },
+    "u": {
+      "source": "u|2829152736",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 0,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "un": {
+      "source": "un|3767410936",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 0,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "wa": {
+      "source": "wa|3001478086",
+      "components": []
+    },
+    "wan": {
+      "source": "wan|3211473021",
+      "components": []
+    },
+    "we": {
+      "source": "we|1881444177",
+      "components": []
+    },
+    "wen": {
+      "source": "wen|686140902",
+      "components": []
+    },
+    "wi": {
+      "source": "wi|1414010582",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 180,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            3
+          ],
+          "subpaths": {
+            "3": [
+              1,
+              2,
+              3
+            ]
+          }
+        }
+      ]
+    },
+    "win": {
+      "source": "win|904364793",
+      "components": [
+        {
+          "role": "vowel",
+          "bearing": 180,
+          "placement": "interior",
+          "behind": false,
+          "paths": [
+            5
+          ],
+          "subpaths": {
+            "5": [
+              1,
+              2,
+              3
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "word-glyphs": {
+    "a": {
+      "source": "a|4042223853",
+      "components": []
+    },
+    "akesi": {
+      "source": "akesi|4108729582",
+      "components": []
+    },
+    "ala": {
+      "source": "ala|2379275602",
+      "components": []
+    },
+    "alasa": {
+      "source": "alasa|1249118348",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "ale": {
+      "source": "ale|980856097",
+      "components": []
+    },
+    "anpa": {
+      "source": "anpa|2090211974",
+      "components": []
+    },
+    "ante": {
+      "source": "ante|226578178",
+      "components": []
+    },
+    "anu": {
+      "source": "anu|162292057",
+      "components": []
+    },
+    "awen": {
+      "source": "awen|3698147964",
+      "components": []
+    },
+    "e": {
+      "source": "e|3925024462",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 90,
+          "placement": "edge",
+          "behind": true,
+          "paths": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "en": {
+      "source": "en|2187786722",
+      "components": []
+    },
+    "epiku": {
+      "source": "epiku|4178570518",
+      "components": []
+    },
+    "esun": {
+      "source": "esun|713743270",
+      "components": []
+    },
+    "ijo": {
+      "source": "ijo|2330948470",
+      "components": []
+    },
+    "ike": {
+      "source": "ike|3242283456",
+      "components": []
+    },
+    "ilo": {
+      "source": "ilo|1492898132",
+      "components": []
+    },
+    "insa": {
+      "source": "insa|301003358",
+      "components": []
+    },
+    "jaki": {
+      "source": "jaki|485245278",
+      "components": []
+    },
+    "jan": {
+      "source": "jan|1359333925",
+      "components": []
+    },
+    "jasima": {
+      "source": "jasima|1129856361",
+      "components": []
+    },
+    "jelo": {
+      "source": "jelo|4062029293",
+      "components": []
+    },
+    "jo": {
+      "source": "jo|3702026590",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    "kala": {
+      "source": "kala|3031115661",
+      "components": []
+    },
+    "kalama": {
+      "source": "kalama|2507271096",
+      "components": []
+    },
+    "kama": {
+      "source": "kama|3809326198",
+      "components": []
+    },
+    "kasi": {
+      "source": "kasi|771774261",
+      "components": []
+    },
+    "ken": {
+      "source": "ken|4221015026",
+      "components": []
+    },
+    "kepeken": {
+      "source": "kepeken|2591700959",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.57,
+          "sharedPaths": [
+            0,
+            1
+          ],
+          "paths": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "kijetesantakalu": {
+      "source": "kijetesantakalu|2444895940",
+      "components": []
+    },
+    "kili": {
+      "source": "kili|1115974839",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 315,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    "kin": {
+      "source": "kin|3404349327",
+      "components": []
+    },
+    "kipisi": {
+      "source": "kipisi|3893526096",
+      "components": []
+    },
+    "kiwen": {
+      "source": "kiwen|4078574394",
+      "components": []
+    },
+    "ko": {
+      "source": "ko|1060418950",
+      "components": []
+    },
+    "kokosila": {
+      "source": "kokosila|3615102499",
+      "components": []
+    },
+    "kon": {
+      "source": "kon|363473676",
+      "components": []
+    },
+    "kule": {
+      "source": "kule|326031226",
+      "components": []
+    },
+    "kulupu": {
+      "source": "kulupu|3634711492",
+      "components": []
+    },
+    "kute": {
+      "source": "kute|1756502225",
+      "components": []
+    },
+    "la": {
+      "source": "la|3931707221",
+      "components": [
+        {
+          "role": "foot",
+          "bearing": 180,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.56,
+          "sharedPaths": [
+            2,
+            3
+          ],
+          "paths": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    "lanpan": {
+      "source": "lanpan|3180206244",
+      "components": []
+    },
+    "lape": {
+      "source": "lape|2532729516",
+      "components": []
+    },
+    "laso": {
+      "source": "laso|3153305933",
+      "components": []
+    },
+    "lawa": {
+      "source": "lawa|2163905226",
+      "components": []
+    },
+    "leko": {
+      "source": "leko|1087137873",
+      "components": []
+    },
+    "len": {
+      "source": "len|901678869",
+      "components": []
+    },
+    "lete": {
+      "source": "lete|864103201",
+      "components": []
+    },
+    "li": {
+      "source": "li|2225958290",
+      "components": []
+    },
+    "lili": {
+      "source": "lili|14259439",
+      "components": []
+    },
+    "linja": {
+      "source": "linja|2903978632",
+      "components": []
+    },
+    "lipu": {
+      "source": "lipu|455307955",
+      "components": []
+    },
+    "loje": {
+      "source": "loje|3679107537",
+      "components": []
+    },
+    "lon": {
+      "source": "lon|2484872220",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 45,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "bodyCompletion": {
+            "paths": [
+              0,
+              1
+            ],
+            "cubic": [
+              105.026,
+              14.77,
+              137.43,
+              14.77,
+              163.69,
+              37.15,
+              163.69,
+              64.77
+            ]
+          }
+        }
+      ]
+    },
+    "luka": {
+      "source": "luka|4166613269",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 90,
+          "placement": "edge",
+          "behind": true,
+          "paths": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    "lukin": {
+      "source": "lukin|2650516583",
+      "components": []
+    },
+    "lupa": {
+      "source": "lupa|814109694",
+      "components": []
+    },
+    "ma": {
+      "source": "ma|1783058947",
+      "components": []
+    },
+    "mama": {
+      "source": "mama|3789762713",
+      "components": []
+    },
+    "mani": {
+      "source": "mani|2962821331",
+      "components": []
+    },
+    "meli": {
+      "source": "meli|4137905062",
+      "components": []
+    },
+    "meso": {
+      "source": "meso|966631896",
+      "components": []
+    },
+    "mi": {
+      "source": "mi|4071644452",
+      "components": []
+    },
+    "mije": {
+      "source": "mije|793712644",
+      "components": []
+    },
+    "misikeke": {
+      "source": "misikeke|3313791180",
+      "components": []
+    },
+    "moku": {
+      "source": "moku|876030340",
+      "components": []
+    },
+    "moli": {
+      "source": "moli|487269814",
+      "components": []
+    },
+    "monsi": {
+      "source": "monsi|1618242714",
+      "components": []
+    },
+    "monsuta": {
+      "source": "monsuta|3074378977",
+      "components": []
+    },
+    "mu": {
+      "source": "mu|216454342",
+      "components": []
+    },
+    "mun": {
+      "source": "mun|2528752467",
+      "components": []
+    },
+    "musi": {
+      "source": "musi|3495548679",
+      "components": []
+    },
+    "mute": {
+      "source": "mute|3405598636",
+      "components": []
+    },
+    "n": {
+      "source": "n|2289097861",
+      "components": []
+    },
+    "namako": {
+      "source": "namako|921499120",
+      "components": []
+    },
+    "nanpa": {
+      "source": "nanpa|3150464494",
+      "components": []
+    },
+    "nasa": {
+      "source": "nasa|3193225589",
+      "components": []
+    },
+    "nasin": {
+      "source": "nasin|2467724233",
+      "components": []
+    },
+    "nena": {
+      "source": "nena|680292027",
+      "components": []
+    },
+    "ni": {
+      "source": "ni|892531176",
+      "components": []
+    },
+    "nimi": {
+      "source": "nimi|3927361912",
+      "components": [
+        {
+          "role": "foot",
+          "bearing": 180,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.7,
+          "sharedPaths": [
+            0,
+            1
+          ],
+          "paths": [],
+          "bodyExtent": 0.96
+        }
+      ]
+    },
+    "noka": {
+      "source": "noka|1589307096",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": true,
+          "paths": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "o": {
+      "source": "o|3345241227",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    "oko": {
+      "source": "oko|3150903655",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 45,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "olin": {
+      "source": "olin|1929349609",
+      "components": []
+    },
+    "ona": {
+      "source": "ona|2482748112",
+      "components": []
+    },
+    "open": {
+      "source": "open|922326224",
+      "components": []
+    },
+    "pakala": {
+      "source": "pakala|1666778154",
+      "components": []
+    },
+    "pali": {
+      "source": "pali|1722870457",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3
+          ],
+          "subpaths": {
+            "3": [
+              0,
+              1
+            ]
+          }
+        }
+      ]
+    },
+    "palisa": {
+      "source": "palisa|1850032596",
+      "components": []
+    },
+    "pan": {
+      "source": "pan|2358539320",
+      "components": []
+    },
+    "pana": {
+      "source": "pana|2150402264",
+      "components": []
+    },
+    "pi": {
+      "source": "pi|3062539032",
+      "components": [
+        {
+          "role": "neck",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.24,
+          "sharedPaths": [
+            0,
+            1
+          ],
+          "paths": [
+            2
+          ]
+        }
+      ]
+    },
+    "pilin": {
+      "source": "pilin|3488889986",
+      "components": []
+    },
+    "pimeja": {
+      "source": "pimeja|1442447018",
+      "components": []
+    },
+    "pini": {
+      "source": "pini|324182010",
+      "components": []
+    },
+    "pipi": {
+      "source": "pipi|2864299168",
+      "components": []
+    },
+    "poka": {
+      "source": "poka|3386558991",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.54,
+          "sharedPaths": [
+            0,
+            1
+          ],
+          "paths": [
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    "poki": {
+      "source": "poki|1482784309",
+      "components": []
+    },
+    "pona": {
+      "source": "pona|3489664704",
+      "components": []
+    },
+    "sama": {
+      "source": "sama|2942194002",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "cut": 0.27,
+          "sharedPaths": [
+            8,
+            9
+          ],
+          "paths": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            10
+          ]
+        }
+      ]
+    },
+    "seli": {
+      "source": "seli|90978716",
+      "components": []
+    },
+    "selo": {
+      "source": "selo|298453581",
+      "components": []
+    },
+    "seme": {
+      "source": "seme|2026075926",
+      "components": []
+    },
+    "sewi": {
+      "source": "sewi|2048485136",
+      "components": []
+    },
+    "sijelo": {
+      "source": "sijelo|4266746637",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "sike": {
+      "source": "sike|3134367957",
+      "components": []
+    },
+    "sin": {
+      "source": "sin|2555701427",
+      "components": []
+    },
+    "sina": {
+      "source": "sina|568208839",
+      "components": []
+    },
+    "sinpin": {
+      "source": "sinpin|1949101581",
+      "components": []
+    },
+    "sitelen": {
+      "source": "sitelen|1281409077",
+      "components": []
+    },
+    "soko": {
+      "source": "soko|513898499",
+      "components": []
+    },
+    "sona": {
+      "source": "sona|3944000972",
+      "components": []
+    },
+    "soweli": {
+      "source": "soweli|3751624702",
+      "components": []
+    },
+    "suli": {
+      "source": "suli|3273170399",
+      "components": []
+    },
+    "suno": {
+      "source": "suno|1589990906",
+      "components": []
+    },
+    "supa": {
+      "source": "supa|1021346132",
+      "components": []
+    },
+    "suwi": {
+      "source": "suwi|1566997756",
+      "components": []
+    },
+    "tan": {
+      "source": "tan|3028749345",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    "taso": {
+      "source": "taso|440326767",
+      "components": []
+    },
+    "tawa": {
+      "source": "tawa|1518617776",
+      "components": [
+        {
+          "role": "head",
+          "bearing": 0,
+          "placement": "edge",
+          "behind": false,
+          "paths": [
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    "telo": {
+      "source": "telo|3189008773",
+      "components": []
+    },
+    "tenpo": {
+      "source": "tenpo|2807702391",
+      "components": []
+    },
+    "toki": {
+      "source": "toki|1671345252",
+      "components": []
+    },
+    "tomo": {
+      "source": "tomo|2197706527",
+      "components": []
+    },
+    "tonsi": {
+      "source": "tonsi|686662600",
+      "components": []
+    },
+    "tu": {
+      "source": "tu|92610898",
+      "components": []
+    },
+    "unpa": {
+      "source": "unpa|3984287949",
+      "components": []
+    },
+    "uta": {
+      "source": "uta|2471535282",
+      "components": []
+    },
+    "utala": {
+      "source": "utala|2687525111",
+      "components": []
+    },
+    "walo": {
+      "source": "walo|1437615015",
+      "components": []
+    },
+    "wan": {
+      "source": "wan|103356135",
+      "components": []
+    },
+    "waso": {
+      "source": "waso|1066365246",
+      "components": []
+    },
+    "wawa": {
+      "source": "wawa|517987988",
+      "components": []
+    },
+    "weka": {
+      "source": "weka|1086446157",
+      "components": []
+    },
+    "wile": {
+      "source": "wile|1497334922",
+      "components": []
+    }
+  }
+}

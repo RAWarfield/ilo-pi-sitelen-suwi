@@ -1,0 +1,6190 @@
+{
+  "containers": {
+    "cartouche-round-double": {
+      "source": "cartouche-round-double|904536984",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [],
+      "facePaths": [
+        0
+      ]
+    },
+    "cartouche-round-vertical": {
+      "source": "cartouche-round-vertical|207871162",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [],
+      "facePaths": [
+        0
+      ]
+    },
+    "cartouche-round": {
+      "source": "cartouche-round|1917883618",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [],
+      "facePaths": [
+        0
+      ]
+    },
+    "cartouche-square-double": {
+      "source": "cartouche-square-double|3371587708",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [],
+      "facePaths": [
+        0
+      ]
+    },
+    "cartouche-square-vertical": {
+      "source": "cartouche-square-vertical|2438372674",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [],
+      "facePaths": [
+        0
+      ]
+    },
+    "cartouche-square": {
+      "source": "cartouche-square|955608878",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [],
+      "facePaths": [
+        0
+      ]
+    },
+    "colon-double": {
+      "source": "colon-double|710483587",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "colon-single": {
+      "source": "colon-single|3807888682",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "comma-double": {
+      "source": "comma-double|2730342014",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [],
+      "facePaths": [
+        0
+      ]
+    },
+    "comma-single": {
+      "source": "comma-single|1582530204",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [],
+      "facePaths": [
+        0
+      ]
+    },
+    "e-double": {
+      "source": "e-double|863123832",
+      "outlines": [
+        {
+          "paths": [
+            9
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    "e-horizontal": {
+      "source": "e-horizontal|1741959726",
+      "outlines": [
+        {
+          "paths": [
+            9
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    "e-single": {
+      "source": "e-single|3844014936",
+      "outlines": [
+        {
+          "paths": [
+            9
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    "e-vertical": {
+      "source": "e-vertical|3131567618",
+      "outlines": [
+        {
+          "paths": [
+            9
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    "exclamation-double": {
+      "source": "exclamation-double|3797079539",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ],
+          "boundaryFaces": [
+            2
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        4
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "exclamation-single": {
+      "source": "exclamation-single|2278305267",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ],
+          "boundaryFaces": [
+            2
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        4
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "kepeken-single-side": {
+      "source": "kepeken-single-side|2560100025",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "protect": [
+            [
+              0.6,
+              0,
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "kepeken-single": {
+      "source": "kepeken-single|888163560",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "protect": [
+            [
+              0,
+              0,
+              1,
+              0.4
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "la-double": {
+      "source": "la-double|3381843124",
+      "outlines": [
+        {
+          "paths": [
+            1,
+            11
+          ],
+          "boundary": "silhouette",
+          "protect": [
+            [
+              0.15,
+              0.86,
+              0.85,
+              0.93
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ]
+    },
+    "la-horizontal": {
+      "source": "la-horizontal|2884207099",
+      "outlines": [
+        {
+          "paths": [
+            1,
+            11
+          ],
+          "boundary": "silhouette",
+          "protect": [
+            [
+              0.14,
+              0.77,
+              0.86,
+              0.89
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ]
+    },
+    "la-single": {
+      "source": "la-single|1033830361",
+      "outlines": [
+        {
+          "paths": [
+            1,
+            9
+          ],
+          "boundary": "silhouette",
+          "protect": [
+            [
+              0.18,
+              0.79,
+              0.82,
+              0.9
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    "la-vertical": {
+      "source": "la-vertical|2125947551",
+      "outlines": [
+        {
+          "paths": [
+            1,
+            9
+          ],
+          "boundary": "silhouette",
+          "protect": [
+            [
+              0.19,
+              0.855,
+              0.81,
+              0.925
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    "li-double": {
+      "source": "li-double|616327818",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [],
+      "facePaths": [
+        0
+      ]
+    },
+    "li-horizontal": {
+      "source": "li-horizontal|1436328258",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [],
+      "facePaths": [
+        0
+      ]
+    },
+    "li-single": {
+      "source": "li-single|54411086",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [],
+      "facePaths": [
+        0
+      ]
+    },
+    "li-vertical": {
+      "source": "li-vertical|2280701264",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [],
+      "facePaths": [
+        0
+      ]
+    },
+    "lon-horizontal": {
+      "source": "lon-horizontal|1562694431",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "lon-side-horizontal": {
+      "source": "lon-side-horizontal|1858797010",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "lon-side-single-side": {
+      "source": "lon-side-single-side|670391281",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "lon-side-single": {
+      "source": "lon-side-single|1441264473",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "lon-single-side": {
+      "source": "lon-single-side|9787145",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "lon-single": {
+      "source": "lon-single|2966476179",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "lon-vertical-side": {
+      "source": "lon-vertical-side|1384121050",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "lon-vertical": {
+      "source": "lon-vertical|4291484744",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "o-double-side": {
+      "source": "o-double-side|8919805",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5,
+        7,
+        8
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "o-double": {
+      "source": "o-double|933750839",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5,
+        7,
+        8
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "o-horizontal": {
+      "source": "o-horizontal|2909636794",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5,
+        6,
+        8
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        7
+      ]
+    },
+    "o-narrow-side": {
+      "source": "o-narrow-side|2718106354",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5,
+        6,
+        8
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        7
+      ]
+    },
+    "o-single-side": {
+      "source": "o-single-side|2455765226",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5,
+        6,
+        8
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        7
+      ]
+    },
+    "o-single": {
+      "source": "o-single|873888163",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5,
+        6,
+        8
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        7
+      ]
+    },
+    "o-vertical": {
+      "source": "o-vertical|1478993633",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5,
+        6,
+        8
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        7
+      ]
+    },
+    "ona-small": {
+      "source": "ona-small|2054106170",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        4
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "pi-double": {
+      "source": "pi-double|2162184191",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "protect": [
+            [
+              0.84,
+              0,
+              1,
+              0.2
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "pi-horizontal": {
+      "source": "pi-horizontal|3639981379",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "protect": [
+            [
+              0.82,
+              0,
+              1,
+              0.3
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "pi-single-up": {
+      "source": "pi-single-up|2500108687",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "protect": [
+            [
+              0.74,
+              0,
+              1,
+              0.3
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "pi-single": {
+      "source": "pi-single|3996687442",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "protect": [
+            [
+              0,
+              0.67,
+              0.27,
+              1
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "pi-vertical": {
+      "source": "pi-vertical|2189009532",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "protect": [
+            [
+              0,
+              0.82,
+              0.48,
+              1
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "point-double": {
+      "source": "point-double|2501238346",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        },
+        {
+          "paths": [
+            3
+          ]
+        }
+      ],
+      "protectedPaths": [],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "point-single": {
+      "source": "point-single|888359629",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        },
+        {
+          "paths": [
+            3
+          ]
+        }
+      ],
+      "protectedPaths": [],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "poka-horizontal": {
+      "source": "poka-horizontal|2918777250",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "protect": [
+            [
+              0,
+              0,
+              0.35,
+              1
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        4
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "poka-single-side": {
+      "source": "poka-single-side|4279127464",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "protect": [
+            [
+              0,
+              0,
+              0.36,
+              1
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        4
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "poka-single": {
+      "source": "poka-single|1304627224",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "protect": [
+            [
+              0,
+              0,
+              1,
+              0.35
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        4
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "poka-vertical": {
+      "source": "poka-vertical|1443282456",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "protect": [
+            [
+              0,
+              0,
+              1,
+              0.25
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        4
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "question-double": {
+      "source": "question-double|4156992520",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        4
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "question-single": {
+      "source": "question-single|2137047344",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        4
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "sama-horizontal": {
+      "source": "sama-horizontal|2404681769",
+      "outlines": [
+        {
+          "paths": [
+            9
+          ],
+          "protect": [
+            [
+              0,
+              0.32,
+              0.2,
+              0.68
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        5,
+        7,
+        10
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    "sama-single-side": {
+      "source": "sama-single-side|3322014865",
+      "outlines": [
+        {
+          "paths": [
+            9
+          ],
+          "protect": [
+            [
+              0,
+              0.32,
+              0.22,
+              0.68
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        5,
+        7,
+        10
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    "sama-single": {
+      "source": "sama-single|1318333285",
+      "outlines": [
+        {
+          "paths": [
+            9
+          ],
+          "protect": [
+            [
+              0.34,
+              0,
+              0.66,
+              0.22
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        5,
+        7,
+        10
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    "sama-vertical": {
+      "source": "sama-vertical|2434860980",
+      "outlines": [
+        {
+          "paths": [
+            9
+          ],
+          "protect": [
+            [
+              0.34,
+              0,
+              0.66,
+              0.14
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        5,
+        7,
+        10
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    "tan-horizontal": {
+      "source": "tan-horizontal|2922546143",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4,
+        6
+      ],
+      "facePaths": [
+        0,
+        2,
+        5
+      ]
+    },
+    "tan-single-side": {
+      "source": "tan-single-side|1083902253",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4,
+        6
+      ],
+      "facePaths": [
+        0,
+        2,
+        5
+      ]
+    },
+    "tan-single": {
+      "source": "tan-single|280901991",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4,
+        6
+      ],
+      "facePaths": [
+        0,
+        2,
+        5
+      ]
+    },
+    "tan-vertical": {
+      "source": "tan-vertical|1433246466",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4,
+        6
+      ],
+      "facePaths": [
+        0,
+        2,
+        5
+      ]
+    },
+    "tawa-horizontal": {
+      "source": "tawa-horizontal|81861900",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "tawa-single-side": {
+      "source": "tawa-single-side|241265554",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "tawa-single": {
+      "source": "tawa-single|4021634396",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "tawa-vertical": {
+      "source": "tawa-vertical|1688494594",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "title-double": {
+      "source": "title-double|2135020684",
+      "outlines": [
+        {
+          "paths": [
+            5,
+            6
+          ],
+          "boundaryFaces": [
+            4
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "title-single": {
+      "source": "title-single|2472318823",
+      "outlines": [
+        {
+          "paths": [
+            5,
+            6
+          ],
+          "boundaryFaces": [
+            4
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    }
+  },
+  "syllables": {
+    "a": {
+      "source": "a|245031713",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "an": {
+      "source": "an|2882495915",
+      "outlines": [
+        {
+          "paths": [
+            5
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        6,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "e": {
+      "source": "e|990476433",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "en": {
+      "source": "en|1859006742",
+      "outlines": [
+        {
+          "paths": [
+            5
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        6,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "i": {
+      "source": "i|3026157875",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "in": {
+      "source": "in|1667232462",
+      "outlines": [
+        {
+          "paths": [
+            5
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        6
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "ja": {
+      "source": "ja|3705915604",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "perimeterOnly": true,
+          "protect": [
+            [
+              0.56,
+              0,
+              1,
+              0.39
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "jan": {
+      "source": "jan|2796099056",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ],
+          "perimeterOnly": true,
+          "protect": [
+            [
+              0.56,
+              0,
+              1,
+              0.39
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        4,
+        5,
+        6,
+        7
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "je": {
+      "source": "je|2935237034",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "perimeterOnly": true,
+          "protect": [
+            [
+              0.56,
+              0,
+              1,
+              0.39
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        4
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "jen": {
+      "source": "jen|3042151829",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ],
+          "perimeterOnly": true,
+          "protect": [
+            [
+              0.56,
+              0,
+              1,
+              0.39
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "jo": {
+      "source": "jo|1533441696",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "perimeterOnly": true,
+          "protect": [
+            [
+              0.56,
+              0,
+              1,
+              0.39
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        4,
+        5
+      ],
+      "facePaths": [
+        0,
+        3
+      ]
+    },
+    "jon": {
+      "source": "jon|1173166049",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ],
+          "perimeterOnly": true,
+          "protect": [
+            [
+              0.56,
+              0,
+              1,
+              0.39
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        4,
+        6,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        5
+      ]
+    },
+    "ju": {
+      "source": "ju|2078868622",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "perimeterOnly": true,
+          "protect": [
+            [
+              0.56,
+              0,
+              1,
+              0.39
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        4
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "jun": {
+      "source": "jun|1566052176",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ],
+          "perimeterOnly": true,
+          "protect": [
+            [
+              0.56,
+              0,
+              1,
+              0.39
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "ka": {
+      "source": "ka|3306670605",
+      "outlines": [
+        {
+          "paths": [
+            5
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        6,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "kan": {
+      "source": "kan|3516292948",
+      "outlines": [
+        {
+          "paths": [
+            7
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        5,
+        8,
+        9
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "ke": {
+      "source": "ke|1367441830",
+      "outlines": [
+        {
+          "paths": [
+            5
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        6,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "ken": {
+      "source": "ken|3104557338",
+      "outlines": [
+        {
+          "paths": [
+            7
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        5,
+        8,
+        9
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "ki": {
+      "source": "ki|428465404",
+      "outlines": [
+        {
+          "paths": [
+            5
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        6
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "kin": {
+      "source": "kin|2407281349",
+      "outlines": [
+        {
+          "paths": [
+            7
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        5,
+        8
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "ko": {
+      "source": "ko|2937898638",
+      "outlines": [
+        {
+          "paths": [
+            5
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        6,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "kon": {
+      "source": "kon|3008071931",
+      "outlines": [
+        {
+          "paths": [
+            7
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        5,
+        8,
+        9
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "ku": {
+      "source": "ku|1054596469",
+      "outlines": [
+        {
+          "paths": [
+            5
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        6,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "kun": {
+      "source": "kun|4241862316",
+      "outlines": [
+        {
+          "paths": [
+            7
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        5,
+        8,
+        9
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "la": {
+      "source": "la|1977645407",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        4
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "lan": {
+      "source": "lan|237460573",
+      "outlines": [
+        {
+          "paths": [
+            6
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        4,
+        7,
+        8,
+        9
+      ],
+      "facePaths": [
+        0,
+        2,
+        5
+      ]
+    },
+    "le": {
+      "source": "le|2992411508",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "len": {
+      "source": "len|2437889624",
+      "outlines": [
+        {
+          "paths": [
+            6
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        4,
+        7,
+        8
+      ],
+      "facePaths": [
+        0,
+        2,
+        5
+      ]
+    },
+    "li": {
+      "source": "li|4036135748",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "lin": {
+      "source": "lin|2597098925",
+      "outlines": [
+        {
+          "paths": [
+            6
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        4,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        5
+      ]
+    },
+    "lo": {
+      "source": "lo|2107361571",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        4,
+        5
+      ],
+      "facePaths": [
+        0,
+        3
+      ]
+    },
+    "lon": {
+      "source": "lon|1732136253",
+      "outlines": [
+        {
+          "paths": [
+            6
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        4,
+        7,
+        9,
+        10
+      ],
+      "facePaths": [
+        0,
+        2,
+        5,
+        8
+      ]
+    },
+    "lu": {
+      "source": "lu|3585968627",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "lun": {
+      "source": "lun|2572451869",
+      "outlines": [
+        {
+          "paths": [
+            6
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        4,
+        7,
+        8
+      ],
+      "facePaths": [
+        0,
+        2,
+        5
+      ]
+    },
+    "ma": {
+      "source": "ma|2810345162",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4,
+        5
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "man": {
+      "source": "man|2362931781",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        5,
+        6,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "me": {
+      "source": "me|796477398",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "men": {
+      "source": "men|324450170",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        5,
+        6
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "mi": {
+      "source": "mi|2955829612",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "min": {
+      "source": "min|3280559441",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        5
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "mo": {
+      "source": "mo|418660137",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5,
+        6
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "mon": {
+      "source": "mon|4117509868",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        5,
+        7,
+        8
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "mu": {
+      "source": "mu|2289429892",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "mun": {
+      "source": "mun|510853206",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        5,
+        6
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "na": {
+      "source": "na|3574228735",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        4
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "nan": {
+      "source": "nan|3189519564",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "ne": {
+      "source": "ne|2319924401",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "nen": {
+      "source": "nen|3156219822",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        4,
+        5
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "ni": {
+      "source": "ni|2708864454",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "nin": {
+      "source": "nin|1069702377",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        4
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "no": {
+      "source": "no|3829255351",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "non": {
+      "source": "non|4187179178",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        5,
+        6
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "nu": {
+      "source": "nu|662154989",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "nun": {
+      "source": "nun|862995600",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        4,
+        5
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "o": {
+      "source": "o|2829896079",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "on": {
+      "source": "on|2521467374",
+      "outlines": [
+        {
+          "paths": [
+            5
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        7,
+        8
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "pa": {
+      "source": "pa|2580853229",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "perimeterOnly": true,
+          "protect": [
+            [
+              0.3,
+              0,
+              1,
+              0.3
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        4
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "pan": {
+      "source": "pan|1107475594",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ],
+          "perimeterOnly": true,
+          "protect": [
+            [
+              0.3,
+              0,
+              1,
+              0.3
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "pe": {
+      "source": "pe|595482360",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "perimeterOnly": true,
+          "protect": [
+            [
+              0.3,
+              0,
+              1,
+              0.3
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "pen": {
+      "source": "pen|72026527",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ],
+          "perimeterOnly": true,
+          "protect": [
+            [
+              0.3,
+              0,
+              1,
+              0.3
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        4,
+        5
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "pi": {
+      "source": "pi|1501939215",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "perimeterOnly": true,
+          "protect": [
+            [
+              0.3,
+              0,
+              1,
+              0.3
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "pin": {
+      "source": "pin|2402898011",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ],
+          "perimeterOnly": true,
+          "protect": [
+            [
+              0.3,
+              0,
+              1,
+              0.3
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        4
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "po": {
+      "source": "po|797656711",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "perimeterOnly": true,
+          "protect": [
+            [
+              0.3,
+              0,
+              1,
+              0.3
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        4,
+        5
+      ],
+      "facePaths": [
+        0,
+        3
+      ]
+    },
+    "pon": {
+      "source": "pon|1579360923",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ],
+          "perimeterOnly": true,
+          "protect": [
+            [
+              0.3,
+              0,
+              1,
+              0.3
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        4,
+        6,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        5
+      ]
+    },
+    "pu": {
+      "source": "pu|3823279660",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "perimeterOnly": true,
+          "protect": [
+            [
+              0.3,
+              0,
+              1,
+              0.3
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "pun": {
+      "source": "pun|599587182",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ],
+          "perimeterOnly": true,
+          "protect": [
+            [
+              0.3,
+              0,
+              1,
+              0.3
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        4,
+        5
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "sa": {
+      "source": "sa|604838813",
+      "outlines": [
+        {
+          "paths": [
+            5
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        6,
+        7,
+        8
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "san": {
+      "source": "san|1367732619",
+      "outlines": [
+        {
+          "paths": [
+            7
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        5,
+        8,
+        9,
+        10
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "se": {
+      "source": "se|2702499103",
+      "outlines": [
+        {
+          "paths": [
+            5
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        6,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "sen": {
+      "source": "sen|3429160049",
+      "outlines": [
+        {
+          "paths": [
+            7
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        5,
+        8,
+        9
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "si": {
+      "source": "si|2139513194",
+      "outlines": [
+        {
+          "paths": [
+            5
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        6
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "sin": {
+      "source": "sin|2339354104",
+      "outlines": [
+        {
+          "paths": [
+            7
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        5,
+        8
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "so": {
+      "source": "so|1206863664",
+      "outlines": [
+        {
+          "paths": [
+            5
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        7,
+        8
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "son": {
+      "source": "son|1944054409",
+      "outlines": [
+        {
+          "paths": [
+            7
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        5,
+        9,
+        10
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    "su": {
+      "source": "su|2308089216",
+      "outlines": [
+        {
+          "paths": [
+            5
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        6,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "sun": {
+      "source": "sun|1468084552",
+      "outlines": [
+        {
+          "paths": [
+            7
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        5,
+        8,
+        9
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "ta": {
+      "source": "ta|2780334771",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4,
+        5
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "tan": {
+      "source": "tan|1636468616",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        5,
+        6,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "te": {
+      "source": "te|1727418145",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "ten": {
+      "source": "ten|843229012",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        5,
+        6
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "to": {
+      "source": "to|4260554254",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5,
+        6
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "ton": {
+      "source": "ton|2940682875",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        5,
+        7,
+        8
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "tu": {
+      "source": "tu|1352694602",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "tun": {
+      "source": "tun|1931970734",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        5,
+        6
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "u": {
+      "source": "u|2829152736",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "un": {
+      "source": "un|3767410936",
+      "outlines": [
+        {
+          "paths": [
+            5
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        6,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "wa": {
+      "source": "wa|3001478086",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4,
+        5
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "wan": {
+      "source": "wan|3211473021",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        5,
+        6,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "we": {
+      "source": "we|1881444177",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "wen": {
+      "source": "wen|686140902",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        5,
+        6
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "wi": {
+      "source": "wi|1414010582",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "win": {
+      "source": "win|904364793",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        5
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    }
+  },
+  "word-glyphs": {
+    "a": {
+      "source": "a|4042223853",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "akesi": {
+      "source": "akesi|4108729582",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "perimeterOnly": true
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        4
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "ala": {
+      "source": "ala|2379275602",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4,
+        5
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "alasa": {
+      "source": "alasa|1249118348",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "ale": {
+      "source": "ale|980856097",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4,
+        6
+      ],
+      "facePaths": [
+        0,
+        2,
+        5
+      ]
+    },
+    "anpa": {
+      "source": "anpa|2090211974",
+      "outlines": [
+        {
+          "paths": [
+            2
+          ],
+          "perimeterOnly": true
+        }
+      ],
+      "protectedPaths": [
+        3
+      ],
+      "facePaths": [
+        0,
+        1
+      ]
+    },
+    "ante": {
+      "source": "ante|226578178",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        4
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "anu": {
+      "source": "anu|162292057",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "awen": {
+      "source": "awen|3698147964",
+      "outlines": [
+        {
+          "paths": [
+            4
+          ],
+          "perimeterOnly": true,
+          "protect": [
+            [
+              0.3,
+              0.1,
+              0.72,
+              0.46
+            ],
+            [
+              0.09,
+              0.38,
+              0.42,
+              0.75
+            ]
+          ],
+          "boundaryFaces": [
+            3
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        5
+      ],
+      "facePaths": [
+        0,
+        1,
+        3
+      ]
+    },
+    "e": {
+      "source": "e|3925024462",
+      "outlines": [
+        {
+          "paths": [
+            9
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    "en": {
+      "source": "en|2187786722",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "epiku": {
+      "source": "epiku|4178570518",
+      "outlines": [
+        {
+          "paths": [
+            0
+          ],
+          "perimeterOnly": true
+        }
+      ],
+      "protectedPaths": [
+        2,
+        4
+      ],
+      "facePaths": [
+        1,
+        3
+      ]
+    },
+    "esun": {
+      "source": "esun|713743270",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "ijo": {
+      "source": "ijo|2330948470",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "ike": {
+      "source": "ike|3242283456",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        18
+      ]
+    },
+    "ilo": {
+      "source": "ilo|1492898132",
+      "outlines": [
+        {
+          "paths": [
+            15
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        17
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16
+      ]
+    },
+    "insa": {
+      "source": "insa|301003358",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "jaki": {
+      "source": "jaki|485245278",
+      "outlines": [
+        {
+          "paths": [
+            7
+          ],
+          "protect": [
+            [
+              0,
+              0.2,
+              0.36,
+              0.79
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        5,
+        8,
+        9,
+        10
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "jan": {
+      "source": "jan|1359333925",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ],
+          "protect": [
+            [
+              0.23,
+              0,
+              0.76,
+              0.46
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        4,
+        5
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "jasima": {
+      "source": "jasima|1129856361",
+      "outlines": [
+        {
+          "paths": [
+            0
+          ],
+          "perimeterOnly": true
+        }
+      ],
+      "protectedPaths": [
+        3
+      ],
+      "facePaths": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "jelo": {
+      "source": "jelo|4062029293",
+      "outlines": [
+        {
+          "paths": [
+            2
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4
+      ],
+      "facePaths": [
+        0,
+        1
+      ]
+    },
+    "jo": {
+      "source": "jo|3702026590",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        4,
+        6
+      ],
+      "facePaths": [
+        0,
+        3,
+        5
+      ]
+    },
+    "kala": {
+      "source": "kala|3031115661",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "kalama": {
+      "source": "kalama|2507271096",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "kama": {
+      "source": "kama|3809326198",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "boundaryFaces": [
+            0
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "kasi": {
+      "source": "kasi|771774261",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ]
+    },
+    "ken": {
+      "source": "ken|4221015026",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "perimeterOnly": true
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "kepeken": {
+      "source": "kepeken|2591700959",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "protect": [
+            [
+              0,
+              0,
+              1,
+              0.43
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "kijetesantakalu": {
+      "source": "kijetesantakalu|2444895940",
+      "outlines": [
+        {
+          "paths": [
+            0
+          ],
+          "perimeterOnly": true,
+          "protect": [
+            [
+              0,
+              0,
+              0.25,
+              0.32
+            ],
+            [
+              0.75,
+              0,
+              1,
+              0.32
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [],
+      "facePaths": [
+        1,
+        2
+      ]
+    },
+    "kili": {
+      "source": "kili|1115974839",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "kin": {
+      "source": "kin|3404349327",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "kipisi": {
+      "source": "kipisi|3893526096",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "kiwen": {
+      "source": "kiwen|4078574394",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "ko": {
+      "source": "ko|1060418950",
+      "outlines": [
+        {
+          "paths": [
+            5
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        6,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "kokosila": {
+      "source": "kokosila|3615102499",
+      "outlines": [
+        {
+          "paths": [
+            0
+          ],
+          "perimeterOnly": true
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        1,
+        3
+      ]
+    },
+    "kon": {
+      "source": "kon|363473676",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "perimeterOnly": true
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "kule": {
+      "source": "kule|326031226",
+      "outlines": [
+        {
+          "paths": [
+            2
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4
+      ],
+      "facePaths": [
+        0,
+        1
+      ]
+    },
+    "kulupu": {
+      "source": "kulupu|3634711492",
+      "outlines": [
+        {
+          "paths": [
+            2
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4,
+        5
+      ],
+      "facePaths": [
+        0,
+        1
+      ]
+    },
+    "kute": {
+      "source": "kute|1756502225",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "la": {
+      "source": "la|3931707221",
+      "outlines": [
+        {
+          "paths": [
+            1,
+            3
+          ],
+          "boundary": "silhouette",
+          "perimeterOnly": true
+        }
+      ],
+      "protectedPaths": [
+        4,
+        5,
+        6,
+        8
+      ],
+      "facePaths": [
+        0,
+        2,
+        7
+      ]
+    },
+    "lanpan": {
+      "source": "lanpan|3180206244",
+      "outlines": [
+        {
+          "paths": [
+            0
+          ],
+          "perimeterOnly": true
+        }
+      ],
+      "protectedPaths": [
+        4,
+        5
+      ],
+      "facePaths": [
+        1,
+        2,
+        3,
+        6
+      ]
+    },
+    "lape": {
+      "source": "lape|2532729516",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "boundaryFaces": [
+            0
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4,
+        5
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "laso": {
+      "source": "laso|3153305933",
+      "outlines": [
+        {
+          "paths": [
+            2
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "facePaths": [
+        0,
+        1
+      ]
+    },
+    "lawa": {
+      "source": "lawa|2163905226",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ],
+          "protect": [
+            [
+              0.24,
+              0,
+              0.76,
+              0.54
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        4
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "leko": {
+      "source": "leko|1087137873",
+      "outlines": [
+        {
+          "paths": [
+            0
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        5
+      ],
+      "facePaths": [
+        1,
+        4
+      ]
+    },
+    "len": {
+      "source": "len|901678869",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "lete": {
+      "source": "lete|864103201",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "li": {
+      "source": "li|2225958290",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [],
+      "facePaths": [
+        0
+      ]
+    },
+    "lili": {
+      "source": "lili|14259439",
+      "outlines": [
+        {
+          "paths": [
+            5
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        7,
+        9
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    "linja": {
+      "source": "linja|2903978632",
+      "outlines": [
+        {
+          "paths": [
+            2
+          ],
+          "perimeterOnly": true
+        }
+      ],
+      "protectedPaths": [],
+      "facePaths": [
+        0,
+        1
+      ]
+    },
+    "lipu": {
+      "source": "lipu|455307955",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "perimeterOnly": true
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "loje": {
+      "source": "loje|3679107537",
+      "outlines": [
+        {
+          "paths": [
+            2
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "facePaths": [
+        0,
+        1
+      ]
+    },
+    "lon": {
+      "source": "lon|2484872220",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "boundaryFaces": [
+            0
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "luka": {
+      "source": "luka|4166613269",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "lukin": {
+      "source": "lukin|2650516583",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "lupa": {
+      "source": "lupa|814109694",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "ma": {
+      "source": "ma|1783058947",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "mama": {
+      "source": "mama|3789762713",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "perimeterOnly": true
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "mani": {
+      "source": "mani|2962821331",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "meli": {
+      "source": "meli|4137905062",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        4
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "meso": {
+      "source": "meso|966631896",
+      "outlines": [
+        {
+          "paths": [
+            0
+          ],
+          "perimeterOnly": true,
+          "protect": [
+            [
+              0,
+              0.88,
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        4,
+        5,
+        6
+      ],
+      "facePaths": [
+        1,
+        2,
+        3,
+        7
+      ]
+    },
+    "mi": {
+      "source": "mi|4071644452",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "mije": {
+      "source": "mije|793712644",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "misikeke": {
+      "source": "misikeke|3313791180",
+      "outlines": [
+        {
+          "paths": [
+            0
+          ],
+          "perimeterOnly": true,
+          "protect": [
+            [
+              0,
+              0,
+              1,
+              0.34
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        4,
+        5
+      ],
+      "facePaths": [
+        1,
+        2,
+        3
+      ]
+    },
+    "moku": {
+      "source": "moku|876030340",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [],
+      "facePaths": [
+        0
+      ]
+    },
+    "moli": {
+      "source": "moli|487269814",
+      "outlines": [
+        {
+          "paths": [
+            2
+          ],
+          "boundaryFaces": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4,
+        6,
+        8
+      ],
+      "facePaths": [
+        0,
+        1,
+        5,
+        7
+      ]
+    },
+    "monsi": {
+      "source": "monsi|1618242714",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "monsuta": {
+      "source": "monsuta|3074378977",
+      "outlines": [
+        {
+          "paths": [
+            0
+          ],
+          "perimeterOnly": true
+        }
+      ],
+      "protectedPaths": [],
+      "facePaths": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "mu": {
+      "source": "mu|216454342",
+      "outlines": [
+        {
+          "paths": [
+            13
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        15,
+        16,
+        17
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ]
+    },
+    "mun": {
+      "source": "mun|2528752467",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        4
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "musi": {
+      "source": "musi|3495548679",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        4
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "mute": {
+      "source": "mute|3405598636",
+      "outlines": [
+        {
+          "paths": [
+            2
+          ],
+          "perimeterOnly": true,
+          "boundary": "silhouette"
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4,
+        5
+      ],
+      "facePaths": [
+        0,
+        1
+      ]
+    },
+    "n": {
+      "source": "n|2289097861",
+      "outlines": [
+        {
+          "paths": [
+            0
+          ],
+          "perimeterOnly": true
+        }
+      ],
+      "protectedPaths": [],
+      "facePaths": [
+        1,
+        2
+      ]
+    },
+    "namako": {
+      "source": "namako|921499120",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "perimeterOnly": true
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "nanpa": {
+      "source": "nanpa|3150464494",
+      "outlines": [
+        {
+          "paths": [
+            1,
+            3,
+            5
+          ],
+          "perimeterOnly": true
+        }
+      ],
+      "protectedPaths": [],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "nasa": {
+      "source": "nasa|3193225589",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "nasin": {
+      "source": "nasin|2467724233",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        5,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "nena": {
+      "source": "nena|680292027",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "ni": {
+      "source": "ni|892531176",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5,
+        6,
+        8
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        7
+      ]
+    },
+    "nimi": {
+      "source": "nimi|3927361912",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "noka": {
+      "source": "noka|1589307096",
+      "outlines": [
+        {
+          "paths": [
+            7
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        5,
+        9,
+        11
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ]
+    },
+    "o": {
+      "source": "o|3345241227",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5,
+        6,
+        8
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        7
+      ]
+    },
+    "oko": {
+      "source": "oko|3150903655",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4,
+        5
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "olin": {
+      "source": "olin|1929349609",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "protect": [
+            [
+              0.43,
+              0.18,
+              0.74,
+              0.53
+            ]
+          ],
+          "perimeterOnly": true
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "ona": {
+      "source": "ona|2482748112",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "open": {
+      "source": "open|922326224",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "facePaths": [
+        0,
+        3
+      ]
+    },
+    "pakala": {
+      "source": "pakala|1666778154",
+      "outlines": [
+        {
+          "paths": [
+            2
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3
+      ],
+      "facePaths": [
+        0,
+        1
+      ]
+    },
+    "pali": {
+      "source": "pali|1722870457",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "palisa": {
+      "source": "palisa|1850032596",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "perimeterOnly": true
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "pan": {
+      "source": "pan|2358539320",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "pana": {
+      "source": "pana|2150402264",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "pi": {
+      "source": "pi|3062539032",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "protect": [
+            [
+              0.73,
+              0,
+              1,
+              0.3
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "pilin": {
+      "source": "pilin|3488889986",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4,
+        5
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "pimeja": {
+      "source": "pimeja|1442447018",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        4,
+        5
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "pini": {
+      "source": "pini|324182010",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        4,
+        5
+      ],
+      "facePaths": [
+        0,
+        3
+      ]
+    },
+    "pipi": {
+      "source": "pipi|2864299168",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        4
+      ],
+      "facePaths": [
+        0,
+        3
+      ]
+    },
+    "poka": {
+      "source": "poka|3386558991",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "protect": [
+            [
+              0,
+              0,
+              1,
+              0.46
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        4
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "poki": {
+      "source": "poki|1482784309",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "boundaryFaces": [
+            0
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4,
+        5
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "pona": {
+      "source": "pona|3489664704",
+      "outlines": [
+        {
+          "paths": [
+            2
+          ],
+          "perimeterOnly": true
+        }
+      ],
+      "protectedPaths": [
+        4,
+        6
+      ],
+      "facePaths": [
+        0,
+        1,
+        3,
+        5
+      ]
+    },
+    "sama": {
+      "source": "sama|2942194002",
+      "outlines": [
+        {
+          "paths": [
+            9
+          ],
+          "protect": [
+            [
+              0.31,
+              0,
+              0.69,
+              0.26
+            ]
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        5,
+        7,
+        10
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    "seli": {
+      "source": "seli|90978716",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "selo": {
+      "source": "selo|298453581",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "seme": {
+      "source": "seme|2026075926",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "sewi": {
+      "source": "sewi|2048485136",
+      "outlines": [
+        {
+          "paths": [
+            3
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        4,
+        5
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "sijelo": {
+      "source": "sijelo|4266746637",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5,
+        7,
+        9
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ]
+    },
+    "sike": {
+      "source": "sike|3134367957",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "sin": {
+      "source": "sin|2555701427",
+      "outlines": [
+        {
+          "paths": [
+            7
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        5,
+        9,
+        11,
+        12
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10
+      ]
+    },
+    "sina": {
+      "source": "sina|568208839",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "sinpin": {
+      "source": "sinpin|1949101581",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "boundaryFaces": [
+            0
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4,
+        5
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "sitelen": {
+      "source": "sitelen|1281409077",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "soko": {
+      "source": "soko|513898499",
+      "outlines": [
+        {
+          "paths": [
+            0
+          ],
+          "perimeterOnly": true
+        }
+      ],
+      "protectedPaths": [
+        2,
+        4
+      ],
+      "facePaths": [
+        1,
+        3,
+        5
+      ]
+    },
+    "sona": {
+      "source": "sona|3944000972",
+      "outlines": [
+        {
+          "paths": [
+            2
+          ],
+          "perimeterOnly": true
+        }
+      ],
+      "protectedPaths": [],
+      "facePaths": [
+        0,
+        1
+      ]
+    },
+    "soweli": {
+      "source": "soweli|3751624702",
+      "outlines": [
+        {
+          "paths": [
+            7
+          ]
+        }
+      ],
+      "protectedPaths": [
+        1,
+        3,
+        5,
+        9,
+        11,
+        13
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12
+      ]
+    },
+    "suli": {
+      "source": "suli|3273170399",
+      "outlines": [
+        {
+          "paths": [
+            2
+          ],
+          "boundaryFaces": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        4
+      ],
+      "facePaths": [
+        0,
+        1,
+        3
+      ]
+    },
+    "suno": {
+      "source": "suno|1589990906",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "supa": {
+      "source": "supa|1021346132",
+      "outlines": [
+        {
+          "paths": [
+            2
+          ]
+        },
+        {
+          "paths": [
+            4
+          ]
+        }
+      ],
+      "protectedPaths": [
+        5,
+        6
+      ],
+      "facePaths": [
+        0,
+        1,
+        3
+      ]
+    },
+    "suwi": {
+      "source": "suwi|1566997756",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "perimeterOnly": true
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "tan": {
+      "source": "tan|3028749345",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4,
+        6
+      ],
+      "facePaths": [
+        0,
+        2,
+        5
+      ]
+    },
+    "taso": {
+      "source": "taso|440326767",
+      "outlines": [
+        {
+          "paths": [
+            1,
+            3,
+            5
+          ],
+          "perimeterOnly": true
+        }
+      ],
+      "protectedPaths": [],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "tawa": {
+      "source": "tawa|1518617776",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5
+      ],
+      "facePaths": [
+        0,
+        2,
+        4
+      ]
+    },
+    "telo": {
+      "source": "telo|3189008773",
+      "outlines": [
+        {
+          "paths": [
+            3,
+            4
+          ],
+          "perimeterOnly": true
+        }
+      ],
+      "protectedPaths": [],
+      "facePaths": [
+        0,
+        1,
+        2
+      ]
+    },
+    "tenpo": {
+      "source": "tenpo|2807702391",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        4
+      ],
+      "facePaths": [
+        0,
+        3
+      ]
+    },
+    "toki": {
+      "source": "toki|1671345252",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "perimeterOnly": true
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4,
+        5
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "tomo": {
+      "source": "tomo|2197706527",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "tonsi": {
+      "source": "tonsi|686662600",
+      "outlines": [
+        {
+          "paths": [
+            0
+          ],
+          "perimeterOnly": true
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "facePaths": [
+        1,
+        4,
+        6,
+        8
+      ]
+    },
+    "tu": {
+      "source": "tu|92610898",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "unpa": {
+      "source": "unpa|3984287949",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "uta": {
+      "source": "uta|2471535282",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "utala": {
+      "source": "utala|2687525111",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "walo": {
+      "source": "walo|1437615015",
+      "outlines": [
+        {
+          "paths": [
+            2
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4
+      ],
+      "facePaths": [
+        0,
+        1
+      ]
+    },
+    "wan": {
+      "source": "wan|103356135",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        2,
+        3
+      ],
+      "facePaths": [
+        0
+      ]
+    },
+    "waso": {
+      "source": "waso|1066365246",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ],
+          "perimeterOnly": true
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4,
+        6,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        5
+      ]
+    },
+    "wawa": {
+      "source": "wawa|517987988",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    },
+    "weka": {
+      "source": "weka|1086446157",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        5,
+        7
+      ],
+      "facePaths": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    "wile": {
+      "source": "wile|1497334922",
+      "outlines": [
+        {
+          "paths": [
+            1
+          ]
+        }
+      ],
+      "protectedPaths": [
+        3,
+        4
+      ],
+      "facePaths": [
+        0,
+        2
+      ]
+    }
+  }
+}

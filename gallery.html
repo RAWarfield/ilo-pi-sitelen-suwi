@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sitelen sitelen · Layout Tuner</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="tuner-page">
+<header class="tuner-header">
+  <div class="topbar">
+    <h1>Layout Tuner</h1>
+    <nav class="actions" aria-label="Navigation"><a href="index.html" class="gallery-link">Editor</a><button type="button" data-theme-toggle aria-pressed="false">Night mode</button></nav>
+  </div>
+  <div class="tuner-intro">
+  <p>Adjust your Editor Settings and compare them against all 34 of <a href="https://jonathangabel.com/toki-pona/dictionaries/gallery/">Jonathan Gabel’s drawings</a>. Changes apply to the editor too, and are saved in this browser. The Default Settings are always available for comparison.</p>
+  <div class="controls">
+    <label><input type="checkbox" id="structure-only" checked> Unscaled structural inputs</label>
+    <label><input type="checkbox" id="show-baseline" checked> Compare Default Settings</label>
+    <label class="filter-label">Find example <input type="search" id="find-example" placeholder="30, tawa, …"></label>
+    <button id="copy-all" disabled>Copy all inputs</button>
+    <a id="download-inputs" href="assets/gallery-structural.txt" download>Download inputs (.txt)</a>
+    <span id="status" role="status">Loading glyphs…</span>
+    <div class="example-reset-controls"><button id="reset-all-examples" type="button" disabled>Reset All Example Sentences</button><span id="example-change-count" role="status">Loading examples…</span></div>
+  </div>
+  </div>
+</header>
+<div class="workbench">
+ <aside class="tuning" aria-labelledby="tuning-heading">
+   <h2 id="tuning-heading">Editor Settings</h2>
+   <p id="profile-status" role="status">Using Default Settings</p>
+   <div class="profile-actions">
+    <button id="reset-profile" type="button">Restore Default Settings</button>
+    <button id="save-profile" type="button">Export JSON</button>
+    <label class="import-button">Import JSON<input id="import-profile" type="file" accept=".json,application/json"></label>
+   </div>
+   <p class="hint">Move a slider or enter an exact value, including values outside the slider range. Reset any individual setting to compare its effect. 100 nominal units = one standard glyph; ratios are decimals.</p>
+   <div id="settings"></div>
+ </aside>
+ <main id="examples" aria-label="Layout comparison"></main>
+</div>
+<footer>References: Jonathan Gabel, <a href="https://www.jonathangabel.com/license/">CC BY 4.0</a>. Reference JPEGs reproduced unmodified. Rendered glyphs use the original jan Same vector library; <a href="assets/GABEL-LICENSE.md">artwork credit</a>.</footer>
+<script type="module" src="js/theme.js"></script>
+<script type="module" src="js/gallery-ui.js"></script>
+</body>
+</html>
