@@ -6,6 +6,7 @@ import {mapShape} from './shape-map.js';
 import {point} from './affine.js';
 import {rect,union} from './geometry.js';
 import {activeWarp,warpBounds} from './deformation.js';
+import {piNeckArtwork} from './pi-neck.js';
 type XY=readonly [number,number];
 /** Component definitions are source-bound and independent of X or layout.
  * Body and moving component have their own vector artwork, ink and contour. */
@@ -53,6 +54,7 @@ function contains(loop:readonly XY[],p:XY):boolean{
  * fitting remain in the original local coordinate system. Subsequent R,
  * reflection, scaling, painting and meld remain ordinary scene features. */
 export function orientArtwork(base:Extract<Drawing,{kind:'asset'}>,spec:OrientationSpec|undefined):Paint|undefined{
+ const pi=piNeckArtwork(base,spec);if(pi)return pi;
  if(!spec)return;
  const component=orientableComponent(base.asset,spec.index);if(!component)return;
  const angle=bearing(spec.angle),native=bearing(component.bearing),delta=bearing(angle-native);
