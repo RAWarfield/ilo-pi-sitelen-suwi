@@ -10,7 +10,7 @@ export const COMMANDS:Readonly<Record<Command,{counts:number[];test?:(a:number[]
  r:{counts:[1],description:'Rotate whole fit block (degrees, clockwise)'},'~':{counts:[1],test:a=>[0,1,2].includes(a[0]),description:'Reflection'},
  f:{counts:[1],test:a=>[0,1,2,3,4,5].includes(a[0]),description:'Fit'},
  c:{counts:[1,2],test:a=>a.length===1||(Number.isInteger(a[0])&&a[0]>=0),description:'Component orientation: Cangle or Cindex/angle'},
- '@':{counts:[2],description:'Translation'},'@@':{counts:[0,1],test:a=>!a.length||[0,1].includes(a[0]),description:'Snap the following cursor to this translation (@@ or @@1 on; @@0 off)'},'=':{counts:[2],test:a=>a.every(v=>[-1,0,1].includes(v)),description:'Alignment'},
+ '@':{counts:[2],description:'Translation'},'@@':{counts:[0,1],test:a=>!a.length||[0,1].includes(a[0]),description:'Snap the following cursor to this translation (@@ or @@1 on; @@0 off)'},g:{counts:[1],test:a=>[0,1].includes(a[0]),description:'Explicit docking: G1 enables contour optimization, G0 uses directional contact'},'=':{counts:[2],test:a=>a.every(v=>[-1,0,1].includes(v)),description:'Alignment'},
  '+':{counts:[1],description:'Fixed child gap (overrides docking)'},'++':{counts:[1,2,4],description:'Padding'},'+++':{counts:[1,2,4],description:'Margin'},
  z:{counts:[1],test:a=>Number.isInteger(a[0]),description:'Override paint layer'},
  y:{counts:[1],test:a=>[0,1,2].includes(a[0]),description:'Overflow'},

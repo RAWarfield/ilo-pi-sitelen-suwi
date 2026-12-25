@@ -1,5 +1,6 @@
 /** Shared data contracts. No runtime dependencies. All layout lengths are nominal glyph units (100 = 1). */
-export type Command = 'x'|'h'|'v'|'d'|'q'|'%'|'*'|'r'|'~'|'f'|'c'|'@'|'@@'|'='|'+'|'++'|'+++'|'z'|'y'|'b'|'^'|'&'|'&&'|'#'|'|'|'\\'|'$';
+import type {Command} from './notation-symbols.js';
+export type {Command} from './notation-symbols.js';
 export interface Span { start:number; end:number }
 export interface Diagnostic { severity:'error'|'warning'; message:string; span:Span }
 export interface Modifier { command:Command; args:number[]; span:Span; meldLayer?:MeldLayer }
@@ -33,13 +34,13 @@ export type MeldSpec={mode:0}|{mode:1;contacts?:[number,number];layer?:MeldLayer
 export interface Options {
  direction?:Direction; variant?:number; phonetic:boolean; arrangement:number; weight:number; aspect?:number;
  scale:[number,number]; rotate:number; reflect?:number; fit:number;
- translate:[number,number]; cursorSnap?:boolean; cursorTranslation?:[number,number]; align:[number,number]; gap:number; gapExplicit?:boolean; padding?:Insets; margin:Insets;
+ translate:[number,number]; cursorSnap?:boolean; docking?:boolean; cursorTranslation?:[number,number]; align:[number,number]; gap:number; gapExplicit?:boolean; padding?:Insets; margin:Insets;
  layer:number; layerExplicit?:boolean; overflow:number; orientation?:OrientationSpec; attach?:[number,number];
  enclosureFit?:boolean; infixLimit?:number; deformation?:number; warp?:Warp; pen?:PenStyle; roundness?:number; laneSpan?:number; frameEnvelope?:[number,number]; meld?:MeldSpec;
 }
 export type Drawing={kind:'asset';asset:Asset;box:Rect;warp?:Warp;pen?:PenStyle;frameStyle?:FrameStyle;meld?:MeldSpec}|{kind:'capsule';box:Rect;pen?:PenStyle;meld?:MeldSpec}|{kind:'group';children:Drawing[];componentAssembly?:boolean;paintOrder?:number[];transform?:string;matrix?:Affine;clip?:Rect;mask?:Drawing}|{kind:'placeholder';box:Rect;label:string};
 export interface Placed { drawing:Drawing; bounds:Rect; layer:number; layerExplicit?:boolean; paintRole?:'punctuation'|'frame'|'word'; overflow:number }
-export interface PaintHint {span?:boolean;rotateInSlot?:boolean}
+export interface PaintHint {span?:boolean;rotateInSlot?:boolean; logical?:boolean; honorSnap?:boolean}
 export interface Block {
  preferred:Size; localPreferred?:Size; options:Options; source:Node; laneChildren?:Block[]; deformable?:boolean; dockingDepth?:number; preferredSpanAspect?:number; crossSpan?:boolean; spanSuppressed?:boolean;
  paint:(slot:Rect,warp?:Warp,hint?:PaintHint)=>Placed;

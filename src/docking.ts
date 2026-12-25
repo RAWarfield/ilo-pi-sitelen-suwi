@@ -107,6 +107,9 @@ export class DockingState {
   }
   const entry:DockItem={slot:{...n,x:bx,y:by},lane:req.lane,grid:chosenGrid?moveGrid(chosenGrid,bx-n.x,by-n.y):undefined,
    reserved:req.reserved,warp};
+  return this.commit(entry);
+ }
+ commit(entry:DockItem):DockItem{
   // Maintain a hypothetical minimum-damage sequence for geometry only.
   // Actual layers are resolved separately, without contour information.
   const damage=this.ordered.map(p=>p.grid&&entry.grid?gridDamage(p.grid,entry.grid):{oldCovered:0,newCovered:0,overlap:0});

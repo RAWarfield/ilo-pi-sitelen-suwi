@@ -7,7 +7,7 @@ export interface SpanAllocation {size:Size;spanned:boolean}
 export function spanContainer(block:Block,size:Size,horizontal:boolean,completedAlong:number,completedCross:number,manualGap:boolean,scope?:number,profile:GeometryProfile=BUILTIN_DEFAULTS):SpanAllocation{
  const chosen=block.options.laneSpan??scope;
  const strength=chosen??(manualGap||block.spanSuppressed?0:profile.spanStrength);
- if(strength<=0||!['container','cartouche'].includes(block.source.kind)||!!block.source.frameModifiers?.length||block.source.modifiers.some(m=>['*','%','f','q','r','@','++','+++','y'].includes(m.command)))return {size,spanned:false};
+ if(strength<=0||!['container','cartouche'].includes(block.source.kind)||!!block.source.frameModifiers?.some(m=>m.command!=='@'||block.options.docking)||block.source.modifiers.some(m=>['*','%','f','q','r','++','+++','y',...(block.options.docking?['@']:[])].includes(m.command)))return {size,spanned:false};
  const along=horizontal?size.w:size.h,cross=horizontal?size.h:size.w;
  // A small mismatch is not a gap to fill; avoid enormous implicit
  // stretching on a deliberately long prior lane.

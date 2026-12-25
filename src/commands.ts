@@ -19,7 +19,7 @@ export function options(node:Node,diagnostics:Diagnostic[],profile:GeometryProfi
    case 'd':o.arrangement=n;break;case 'q':o.weight=n;break;case '%':o.aspect=n/a[1];break;
    case '*':o.scale=[n/100,(a[1]??n)/100];break;case 'r':o.rotate=n;break;case '~':o.reflect=n;break;
    case 'f':o.fit=n;break;case 'c':o.orientation={index:a.length===2?n:0,angle:a.at(-1)!};break;
-   case '@':o.translate=[n,a[1]];break;case '@@':o.cursorSnap=a.length===0||n===1;break;case '=':o.align=[n,a[1]];break;
+   case '@':o.translate=[n,a[1]];break;case '@@':o.cursorSnap=a.length===0||n===1;break;case 'g':o.docking=n===1;break;case '=':o.align=[n,a[1]];break;
    case '+':o.gap=n;o.gapExplicit=true;break;case '++':o.padding=inset(a);break;case '+++':o.margin=inset(a);break;
    case 'z':o.layer=n;o.layerExplicit=true;break;case 'y':o.overflow=n;break;case 'b':o.attach=[n,a[1]];break;
    case '&&':o.meld=meldFromArgs(a,m.meldLayer);break;

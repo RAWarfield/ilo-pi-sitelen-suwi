@@ -7,6 +7,8 @@ import {groupCrossOffset} from './group-edge-alignment.js';
 import {spanContainer,spanAlongGroup} from './lane-span.js';
 import {edgeCandidates} from './deformation.js';
 import {DockingState,type DockItem,type Bounds} from './docking.js';
+import {directionalPosition,type ContactShape} from './directional-contact.js';
+import {makeDockGrid,moveGrid} from './docking-grid.js';
 import {snappedSlots,addOffset,snapDelta,shiftRect,type Offset} from './cursor-snap.js';
 /** Produces slots only. Knows nothing of glyph artwork or text parsing. */
 export interface SlotPlan {preferred:Size;slots:(area:Rect)=>Rect[];warps?:Array<Warp|undefined>;spans?:boolean[];cursorOffset?:Offset;unshiftedNatural?:Size}
@@ -30,11 +32,14 @@ function lanePlan(blocks:Block[],initial:Direction,gap:number,manualGap:boolean,
  let along=0,cross=0,laneExtent=0,lane=0,laneEnd=0,laneMinCross=0,laneLength=0,completedAlong=0,completedCross=0;
  let previous:DockItem|undefined,physicalPrevious:DockItem|undefined;
  let carry:Offset=[0,0];
+ let logicalPrevious:ContactShape|undefined,laneShapes:ContactShape[]=[],completedShapes:ContactShape[]=[];
+ const hasDocking=blocks.some(b=>b.options.docking);
  const dock=new DockingState(profile);
  for(const [i,b] of blocks.entries()){
   const newLane=i>0&&edges[i-1]!==axis;
   if(newLane){
    completedAlong=laneLength;completedCross=laneExtent;laneLength=0;
+   completedShapes=laneShapes;laneShapes=[];logicalPrevious=undefined;
    laneMinCross=cross+laneExtent*.5;
    cross=manualGap?cross+advance(laneExtent,gap):Math.max(laneMinCross,laneEnd+gap);
    along=0;laneExtent=0;laneEnd=cross;lane++;previous=undefined;physicalPrevious=undefined;
@@ -49,12 +54,34 @@ function lanePlan(blocks:Block[],initial:Direction,gap:number,manualGap:boolean,
   const deepCap=frameTuck&&h>=previous!.slot.h*1.22&&previous!.slot.w/previous!.slot.h<1.6;
   const headTuck=deepCap||!!b.dockingDepth&&((!horizontal&&!!previous)||(horizontal&&newLane))&&!manualGap&&!reservesFit(b);
   const tuckDepth=b.dockingDepth??(deepCap?.55:.20);
-  const groupOffset=groupCrossOffset(b,blocks[i-1],previous?.slot,allocation.size,horizontal,manualGap||reservesFit(b));
+  const groupOffset=b.options.docking?groupCrossOffset(b,blocks[i-1],previous?.slot,allocation.size,horizontal,manualGap||reservesFit(b)):0;
   const logicalNominal=horizontal?rect(along,cross+groupOffset,w,h):rect(cross+groupOffset,along,w,h);
   const nominal=shiftRect(logicalNominal,carry);
   if(manualGap){
    boxes.push(logicalNominal);warps.push(undefined);laneLength=Math.max(laneLength,along+(horizontal?w:h));along+=advance(horizontal?w:h,gap,!manualGap);
    laneExtent=Math.max(laneExtent,horizontal?h:w);carry=addOffset(carry,snapDelta(b));continue;
+  }
+  if(!b.options.docking){
+   const reserved=reservesFit(b,false),grid=makeDockGrid(blockContour(b,logicalNominal,undefined,{...hint,logical:true}));
+   const current:ContactShape={slot:logicalNominal,grid,reserved};
+   const contactAxis:Direction=newLane?(horizontal?'v':'h'):axis;
+   const primary=newLane?completedShapes:logicalPrevious?[logicalPrevious]:[];
+   const minimum=newLane?laneMinCross:logicalPrevious?(horizontal?logicalPrevious.slot.x:logicalPrevious.slot.y)+.5:0;
+   const pos=primary.length?directionalPosition(primary,current,contactAxis,gap,minimum):contactAxis==='h'?logicalNominal.x:logicalNominal.y;
+   const x=contactAxis==='h'?pos:logicalNominal.x,y=contactAxis==='v'?pos:logicalNominal.y;
+   const slot=rect(x,y,w,h),logicalGrid=grid?moveGrid(grid,x-logicalNominal.x,y-logicalNominal.y):undefined;
+   const item:ContactShape={slot,grid:logicalGrid,reserved};laneShapes.push(item);logicalPrevious=item;
+   // Explicit G1 may use the actual painted silhouettes of all preceding
+   // glyphs. Without G1 there is no optimization or collision search.
+   const physical=shiftRect(slot,carry),entry:DockItem={slot:physical,lane,reserved:reservesFit(b),grid:hasDocking?makeDockGrid(blockContour(b,physical,undefined,hint)):undefined};
+   if(hasDocking)dock.commit(entry);
+   physicalPrevious=entry;previous={...entry,slot};
+   boxes.push(slot);warps.push(undefined);
+   laneLength=Math.max(laneLength,horizontal?slot.x+slot.w:slot.y+slot.h);
+   along=(horizontal?slot.x:slot.y)+advance(horizontal?slot.w:slot.h,gap,true);
+   laneEnd=Math.max(laneEnd,horizontal?slot.y+slot.h:slot.x+slot.w);laneExtent=Math.max(laneExtent,horizontal?h:w);
+   if(i===0||newLane)cross=horizontal?slot.y:slot.x;
+   carry=addOffset(carry,snapDelta(b));continue;
   }
   const reserved=reservesFit(b),shape=blockContour(b,nominal,undefined,hint);
   // First glyph anchors the document. The first member of each new lane
@@ -86,7 +113,9 @@ function lanePlan(blocks:Block[],initial:Direction,gap:number,manualGap:boolean,
   laneEnd=Math.max(laneEnd,end);laneExtent=Math.max(laneExtent,horizontal?h:w);
   // The first glyph in a docked lane establishes its cross anchor.
   if(!previous)cross=horizontal?slot.y:slot.x;
-  physicalPrevious=entry;previous={...entry,slot};carry=addOffset(carry,snapDelta(b));
+  physicalPrevious=entry;previous={...entry,slot};
+  const logical:ContactShape={slot,grid:makeDockGrid(blockContour(b,slot,entry.warp,{...hint,logical:true})),reserved:reservesFit(b,false)};
+  laneShapes.push(logical);logicalPrevious=logical;carry=addOffset(carry,snapDelta(b));
  }
  const natural=union(boxes),unshifted={w:natural.w,h:natural.h};
  const anchored=boxes.map(b=>rect(b.x-natural.x,b.y-natural.y,b.w,b.h));

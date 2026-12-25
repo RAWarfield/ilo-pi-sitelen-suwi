@@ -48,7 +48,7 @@ export function layout(nodes:Node[],glyphs:GlyphResolver,profile:DefaultProfile=
   if(node.kind==='group'){
    if(o.warp)report(node,'Four deformation offsets require a single vector glyph or frame. Use one strength value for a group.','warning');
    const children=node.children.map(n=>block(n,style)),wrapped=wrap(node,o,groupContent(children,o,report,initialDirection(profile),profile));
-   if(node.modifiers.every(m=>['h','v','#','|','$','z','&&','@@'].includes(m.command)))wrapped.laneChildren=children;
+   if(node.modifiers.every(m=>['h','v','#','|','$','z','&&','@@'].includes(m.command)||m.command==='g'&&(!source.modifiers.some(e=>e.command==='g')||m.args[0]===0&&!children.some(c=>c.options.docking))))wrapped.laneChildren=children;
    return wrapped;
   }
   if(node.kind==='container'||node.kind==='cartouche'||node.kind==='capsule'){

@@ -21,7 +21,8 @@ export function documentContent(lines:Block[][],group:(blocks:Block[],initial:Di
    // Punctuation bands do not reset the root cursor state for the same line.
    for(const b of bs)cursor=b.options.direction??cursor;
    const mainPaint=main.draw(rect(0,0,main.natural.w,main.natural.h));
-   const band=hasPunct?punctuationFit(mainPaint,main.natural,last,profile,main.cursorOffset,main.unshiftedNatural):undefined;
+   const bandBody=hasPunct&&!last.options.docking?main.draw(rect(0,0,main.natural.w,main.natural.h),undefined,{logical:true}):mainPaint;
+   const band=hasPunct?punctuationFit(bandBody,main.natural,last,profile,main.cursorOffset,main.unshiftedNatural):undefined;
    const offset=carried;
    if(band&&hasOffset(snapDelta(last)))carried=addOffset(carried,snapDelta(last));
    // The completed body already reserves its vertical extent, while its

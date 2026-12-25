@@ -77,7 +77,7 @@ export function bindProfileControls(host:HTMLElement,onChange:(profile:DefaultPr
  category('General command defaults','general',true);
  const containers=category('Container settings','containers');
  const punctuation=category('Punctuation settings','punctuation');
- const policies=make('details',undefined,'setting-group');policies.append(make('summary','Layout policies'));host.append(policies);
+ const policies=make('details',undefined,'setting-group');policies.append(make('summary','Layout policies'),make('p','Directional contact is the default. Search ranges, overlap targets and collision penalties apply only when G1 docking is requested.','setting-subheading'));host.append(policies);
  const containerKeys=new Set<SettingKey>(['spanMinRatio','spanMaxRatio','horizontalAspect','verticalAspect','eAspect','spanCrossRatio','spanCrossMax','infixClearance','infixDistortion']);
  const bandKeys=new Set<SettingKey>(['bandWidth','periodHeight','clauseHeight','bandOverlap','bandTuck','bandLayerBias']);
  const remaining=flatSettings.filter(s=>!COMMAND_CONTROL_KEYS.has(s.key));

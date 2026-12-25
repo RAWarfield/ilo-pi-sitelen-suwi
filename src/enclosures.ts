@@ -25,7 +25,7 @@ export function containerContent(frame:Asset,inner:Content,locks:InfixConstraint
  // Resolve body geometry from the actual unscaled slot. This cache is
  // local to the selected vector; no slot can trigger another X lookup.
  const cache=new Map<string,{styled:ReturnType<typeof frameStyleFor>;p:readonly number[];region:ReturnType<typeof interiorRegion>;rigid:Rect;warps:Map<string,Rect>}>();
- return {natural:inner.natural,deformable:!!frame.ink&&!!frame.faces,draw:(outer,warp)=>{
+ return {natural:inner.natural,deformable:!!frame.ink&&!!frame.faces,draw:(outer,warp,hint)=>{
   const box=frameOnly?frameOnly.baseBox(outer):outer;
   const key=box.w.toFixed(3)+'/'+box.h.toFixed(3);
   let g=cache.get(key);
@@ -47,18 +47,18 @@ export function containerContent(frame:Asset,inner:Content,locks:InfixConstraint
     else{relative=fitInterior(rect(0,0,100,100),p,region,samples,locks);g.warps.set(warpKey,relative)}
    }
   }
-  const content=inner.draw(rect(box.x+box.w*relative.x/100,box.y+box.h*relative.y/100,box.w*relative.w/100,box.h*relative.h/100));
+  const content=inner.draw(rect(box.x+box.w*relative.x/100,box.y+box.h*relative.y/100,box.w*relative.w/100,box.h*relative.h/100),undefined,hint);
   const frameBounds=activeWarp(warp)?warpBounds(box,warp):box;
   const original={kind:'asset' as const,asset:frame,box,pen,...(meld?{meld}:{}),frameStyle:styled,...(activeWarp(warp)?{warp}:{})};
   const oriented=orientArtwork(original,orientation);
   const framePaint=oriented??{drawing:original,bounds:frameBounds};
-  const finished=frameOnly?frameOnly.finish(framePaint,box,outer):framePaint;
+  const finished=frameOnly?frameOnly.finish(framePaint,box,outer,hint):framePaint;
   return {drawing:{kind:'group',children:[finished.drawing,content.drawing]},bounds:union([...(frameOnly?[]:[frameBounds]),finished.bounds,content.bounds])};
  }};
 }
 export function capsuleContent(inner:Content,locks:InfixConstraints,onFallback?:()=>void,pen?:PenStyle,meld?:MeldSpec,frameOnly?:FrameTransform):Content{
  const samples=infixSamples(inner),cache=new Map<number,Rect>();
- return {natural:frameOnly?.natural??inner.natural,draw:outer=>{
+ return {natural:frameOnly?.natural??inner.natural,draw:(outer,_warp,hint)=>{
   const box=frameOnly?frameOnly.baseBox(outer):outer;
   const aspect=Math.min(1,Math.max(.001,box.w/box.h));
   let target=cache.get(aspect);
@@ -66,9 +66,9 @@ export function capsuleContent(inner:Content,locks:InfixConstraints,onFallback?:
    target=fitInterior(rect(0,0,100,100),capsuleInterior(aspect,locks.rectangular),capsuleRegion(aspect),samples,locks,onFallback);
    cache.set(aspect,target);
   }
-  const content=inner.draw(rect(box.x+box.w*target.x/100,box.y+box.h*target.y/100,box.w*target.w/100,box.h*target.h/100));
+  const content=inner.draw(rect(box.x+box.w*target.x/100,box.y+box.h*target.y/100,box.w*target.w/100,box.h*target.h/100),undefined,hint);
   const framePaint={drawing:{kind:'capsule' as const,box,pen,...(meld?{meld}:{})},bounds:box};
-  const finished=frameOnly?frameOnly.finish(framePaint,box,outer):framePaint;
+  const finished=frameOnly?frameOnly.finish(framePaint,box,outer,hint):framePaint;
   return {drawing:{kind:'group',children:[finished.drawing,content.drawing]},bounds:union([finished.bounds,content.bounds])};
  }};
 }
@@ -78,9 +78,9 @@ export function enclose(node:Node,o:Options,inside:Content,glyphs:GlyphResolver,
  const onFallback=()=>{if(!warned&&(locks.lockSize&&locks.lockPosition)){
   warned=true;report(node,'Manual infix geometry does not fit the safe outline; keeping the requested geometry.','warning');
  }};
- const padded:Content={natural,draw:b=>{
+ const padded:Content={natural,draw:(b,_warp,hint)=>{
   const sx=b.w/natural.w,sy=b.h/natural.h;
-  return inside.draw(withInsets(b,[pad[0]*sy,pad[1]*sx,pad[2]*sy,pad[3]*sx]));
+  return inside.draw(withInsets(b,[pad[0]*sy,pad[1]*sx,pad[2]*sy,pad[3]*sx]),undefined,hint);
  }};
  if(node.kind==='capsule'){
   if(o.variant!==undefined&&o.variant!==0)report(node,'Capsule has no alternate artwork.');
@@ -92,6 +92,7 @@ export function enclose(node:Node,o:Options,inside:Content,glyphs:GlyphResolver,
  const ratio=padded.natural.w/padded.natural.h;
  const envelope=frameEnvelope(node,o,natural,profile);
  const frameOnly=frameTransform(envelope,frameOptions);
+ const frameChangesAllocation=!!node.frameModifiers?.some(m=>m.command!=='@'||o.docking);
  const finalRatio=(o.aspect??(envelope.w/envelope.h))*o.scale[0]/o.scale[1];
  locks.physicalAspect=finalRatio/ratio;
  const w=o.aspect?Math.sqrt(envelope.w*envelope.h*o.aspect):envelope.w;
@@ -102,8 +103,8 @@ export function enclose(node:Node,o:Options,inside:Content,glyphs:GlyphResolver,
  if(o.orientation&&!orientableComponent(frame,o.orientation.index))report(node,'No orientable component '+o.orientation.index+' for '+frame.id+'.','warning');
  const regular=containerContent(frame,padded,locks,onFallback,!!o.warp,o.pen,o.roundness,o.meld,o.orientation,frameOnly);
  const stretched=new Map<string,Content>();
- return {...regular,natural:frameOnly?.natural??envelope,dockingDepth:n==='tawa'&&o.enclosureFit!==false&&(/tawa-(single|vertical)$/.test(frame.id))?.42:undefined,crossSpan:!frameOnly,preferredSpanAspect:n==='e'?Math.max(profile.eAspect,ratio*1.25):undefined,draw:(box,warp,hint)=>{
-  if(!hint?.span||frameOnly)return regular.draw(box,warp);
+ return {...regular,natural:frameOnly?.natural??envelope,dockingDepth:n==='tawa'&&o.enclosureFit!==false&&(/tawa-(single|vertical)$/.test(frame.id))?.42:undefined,crossSpan:!frameChangesAllocation,preferredSpanAspect:n==='e'?Math.max(profile.eAspect,ratio*1.25):undefined,draw:(box,warp,hint)=>{
+  if(!hint?.span||frameChangesAllocation)return regular.draw(box,warp,hint);
   const width=box.w*o.scale[0],height=box.h*o.scale[1],actual=width/height;
   const key=[width.toFixed(3),height.toFixed(3)].join('/');
   let c=stretched.get(key);
@@ -112,6 +113,6 @@ export function enclose(node:Node,o:Options,inside:Content,glyphs:GlyphResolver,
    c=containerContent(frame,padded,local,onFallback,!!o.warp,o.pen,o.roundness,o.meld,o.orientation,frameOnly);
    stretched.set(key,c);
   }
-  return c.draw(box,warp);
+  return c.draw(box,warp,hint);
  }};
 }

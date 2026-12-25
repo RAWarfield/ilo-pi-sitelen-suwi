@@ -6,7 +6,7 @@ import type {DefaultProfile} from './default-profile.js';
 export type CommandScope='general'|'containers'|'punctuation';
 export const COMMAND_SCOPES:readonly CommandScope[]=['general','containers','punctuation'];
 export type CommandDefaults=Readonly<Partial<Record<CommandScope,string>>>;
-const shared:Command[]=['q','%','*','r','~','f','@','@@','=','++','+++','z','y','^','&&','#'];
+const shared:Command[]=['q','%','*','r','~','f','@','@@','g','=','++','+++','z','y','^','&&','#'];
 export const SCOPE_COMMANDS:Readonly<Record<CommandScope,readonly Command[]>>={
  general:['h','v','d',...shared,'+','b'],
  containers:['d',...shared,'+','b','&','|','\\','$'],
@@ -45,7 +45,9 @@ export function normalizeCommandDefaults(raw:unknown):CommandDefaults{
  if(raw===undefined)return Object.freeze({});
  if(!raw||typeof raw!=='object'||Array.isArray(raw))throw Error('Expected a command-defaults object.');
  const out:Partial<Record<CommandScope,string>>={};
- for(const scope of COMMAND_SCOPES){const v=(raw as Record<string,unknown>)[scope];if(v===undefined||v==='')continue;if(typeof v!=='string')throw Error('Expected a command string for '+scope+'.');const s=readCommands(scope,v).map(commandText).join('');if(s)out[scope]=s;}
+ for(const scope of COMMAND_SCOPES){const v=(raw as Record<string,unknown>)[scope];if(v===undefined||v==='')continue;if(typeof v!=='string')throw Error('Expected a command string for '+scope+'.');// Migrate only serialized settings from the short-lived K spelling.
+  // The editor and the command-string input do not accept K as notation.
+  const s=readCommands(scope,v.replace(/k(?=[01](?![0-9;/]))/gi,'G')).map(commandText).join('');if(s)out[scope]=s;}
  return Object.freeze(out);
 }
 export function configured(profile:DefaultProfile,scope:CommandScope):readonly Modifier[]{
@@ -75,7 +77,7 @@ export function defaultModifiers(node:Node,profile:DefaultProfile,category?:Comm
   if(m.command==='b')return group&&node.children.length===2;
   if(m.command==='d')return group;
   if(m.command==='+')return group||scoped==='punctuation';
-  if(m.command==='@@')return actualGlyph(node)||node.kind==='group'||node.kind==='spacer';
+  if(m.command==='@@'||m.command==='g')return actualGlyph(node)||node.kind==='group'||node.kind==='spacer';
   return actualGlyph(node)&&!scopeOnly.has(m.command);
  });
 }

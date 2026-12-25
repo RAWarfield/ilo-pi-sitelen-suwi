@@ -1,27 +1,23 @@
-import type {Command, Diagnostic, MeldLayer, Modifier, Node, ParseResult} from './contracts.js';
-import {COMMANDS} from './command-registry.js';
+import type {Diagnostic, MeldLayer, Modifier, Node, ParseResult} from './contracts.js';
+import {commandAt,wordAt} from './notation-symbols.js';
 import {FRAME_TRANSFORMS} from './frame-scope.js';
 /** Syntax only: no glyph data or positions. Recovery preserves valid siblings while typing. */
 export function parse(text:string):ParseResult{
  const diagnostics:Diagnostic[]=[];let i=0;let count=0;
  const issue=(message:string,start:number,end=i)=>diagnostics.push({severity:'error',message,span:{start,end:Math.max(start+1,end)}});
  const skip=()=>{while(i<text.length&&/\s/.test(text[i]))i++};
- const token=()=>text[i]?.toLowerCase()??'';
  function modifiers():Modifier[]{
   const out:Modifier[]=[];
   while(i<text.length){
-   let cmd=token();if(!(cmd in COMMANDS))break;
-   const start=i++;
-   if(cmd==='+'){while(text[i]==='+'&&cmd.length<3){cmd+='+';i++}}
-   if(cmd==='&'&&text[i]==='&'){cmd+='&';i++}
-   if(cmd==='@'&&text[i]==='@'){cmd+='@';i++}
+   const cmd=commandAt(text,i);if(!cmd)break;
+   const start=i;i+=cmd.length;
    // A filter prefix belongs to the meld itself, never to Z or scale.
    let meldLayer:MeldLayer|undefined;
    if(cmd==='&&'&&/^[<>*]\d/.test(text.slice(i))){meldLayer=text[i]==='>'?1:text[i]==='<'?-1:0;i++}
    const args:number[]=[];
    const readNumber=()=>{const m=/^-?\d+(?:;\d+)?/.exec(text.slice(i));if(!m)return false;i+=m[0].length;args.push(Number(m[0].replace(';','.')));return true};
    if(readNumber())while(text[i]==='/'){i++;if(!readNumber()){issue('Expected a number after /.',i);break}}
-   out.push({command:cmd as Command,args,span:{start,end:i},...(meldLayer!==undefined?{meldLayer}:{})});
+   out.push({command:cmd,args,span:{start,end:i},...(meldLayer!==undefined?{meldLayer}:{})});
   }
   return out;
  }
@@ -45,8 +41,8 @@ export function parse(text:string):ParseResult{
    }else if(c==='_'){kind='spacer';i++}
    else if(/[.!?,:]/.test(c)){kind='punctuation';value=c;i++}
    else{
-    const m=/^[aeijklmnopstuw]+/i.exec(text.slice(i));
-    if(m){kind='word';value=m[0].toLowerCase();i+=m[0].length}
+    const word=wordAt(text,i);
+    if(word){kind='word';value=word.toLowerCase();i+=word.length}
    }
    if(!kind){issue('Unexpected character '+JSON.stringify(c)+'.',start);i++;continue}
    let mods=modifiers(),frameModifiers:Modifier[]|undefined;

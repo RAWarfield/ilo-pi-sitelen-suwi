@@ -76,6 +76,7 @@ export const DIAGRAMS={
  ],
  '@':[make('one@20/15','Translation moves the glyph after allocation. Positive X is right; positive Y is down.',slot(84,18,65,65)+block(104,33,65,65,'one')+arrow(88,47,101,58))],
  '@@':[make('one@20/15H@@ two','After translating one, the next cursor follows the same offset.',slot(50,16,46,46)+block(70,31,46,46,'one')+arrow(120,54,135,54)+block(139,31,46,46,'two')+slot(119,16,46,46)),make('one@20/15H@@0 two','With snapping disabled, two remains aligned with the original cursor.',slot(50,16,46,46)+block(70,31,46,46,'one')+arrow(98,24,116,24)+block(119,16,46,46,'two'))],
+ g:[make('oneH twoG0','Directional contact keeps two on the original horizontal axis.',block(65,27,66,54,'one','diagram-ink',20)+block(129,27,66,54,'two','diagram-ink',20)),make('oneH twoG1','Explicit docking can move two across the cursor axis as well.',block(65,27,66,54,'one','diagram-ink',20)+slot(131,27,66,54)+block(120,42,66,54,'two','diagram-ink',20)+arrow(164,32,153,44))],
  '=':[
   make('one%2/1F1=-1/0','Align the artwork to the left of its slot.',slot(80,24,120,60)+block(80,24,60,60,'one')),
   make('one%2/1F1=0/0','Center the artwork within its slot.',slot(80,24,120,60)+block(110,24,60,60,'one')),
@@ -92,7 +93,7 @@ export const DIAGRAMS={
  ],
  b:[make('(one two)B45/225','The selected bearings on one and two meet at one attachment point.',block(72,43,66,57,'one')+block(138,6,66,37,'two')+dot(138,43,4,'diagram-contact')+line(116,57,138,43)+line(154,34,138,43))],
  '^':[
-  make('oneH two^100','Dashed guide shows the rigid edge; the same edge bends around the adjacent glyph.',block(69,24,59,59,'one','diagram-ink',18)+slot(128,24,82,59)+path('M128 24H196Q210 24 210 38V69Q210 83 196 83H128Q163 54 128 24Z','diagram-ink')+mark(180,54,'two')),
+  make('oneH twoG1^100','Dashed guide shows the rigid edge; the same edge bends around the adjacent glyph.',block(69,24,59,59,'one','diagram-ink',18)+slot(128,24,82,59)+path('M128 24H196Q210 24 210 38V69Q210 83 196 83H128Q163 54 128 24Z','diagram-ink')+mark(180,54,'two')),
   make('one^0/8/0/0','The top edge bends inward while the other edges remain fixed.',slot(83,14,114,82)+path('M97 14Q140 39 183 14Q197 14 197 28V82Q197 96 183 96H97Q83 96 83 82V28Q83 14 97 14Z','diagram-ink')+mark(140,60,'one')+arrow(140,9,140,29))
  ],
  '&':[

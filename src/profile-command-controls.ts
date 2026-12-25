@@ -25,6 +25,7 @@ const forms:Partial<Record<Command,Form[]>>={
  f:[form('Fit',[select('Mode',['Stretch','Contain','Cover','Natural size','Fit width','Fit height'])])],
  '@':[form('Translation',[distance('X'),distance('Y')])],
  '@@':[form('Off',[],[0]),form('On',[],[1])],
+ g:[form('Directional contact',[],[0]),form('Explicit docking',[],[1])],
  '=':[form('Alignment',[choose('X',[{value:-1,label:'Left'},{value:0,label:'Center'},{value:1,label:'Right'}],0),choose('Y',[{value:-1,label:'Top'},{value:0,label:'Center'},{value:1,label:'Bottom'}],0)])],
  '+':[form('Fixed gap',[distance('Gap')])],
  '++':[form('All sides',[distance('Padding')]),form('Horizontal / vertical',[distance('Horizontal'),distance('Vertical')]),form('Four sides',['Top','Right','Bottom','Left'].map(n=>distance(n)))],

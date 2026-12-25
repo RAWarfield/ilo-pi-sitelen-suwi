@@ -7,6 +7,7 @@ import {gridDamage,makeDockGrid,moveGrid,type DockGrid} from './docking-grid.js'
 import {defaultBandHeight} from './band-envelope.js';
 import {identity} from './affine.js';
 import {advance} from './spacing.js';
+import {directionalPosition} from './directional-contact.js';
 import type {Offset} from './cursor-snap.js';
 
 
@@ -41,7 +42,7 @@ export function punctuationFit(main:Paint,natural:{w:number;h:number},last:Block
  const previous=makeDockGrid(drawingContour(main.drawing,identity,false));
  // Preserve ordinary full-width baseline. If explicit body geometry
  // extends beyond the logical box, the automatic band can span it too.
- const autoWidth=!explicit.includes('*')&&!explicit.includes('@');
+ const autoWidth=!explicit.includes('*')&&(!o.docking||!explicit.includes('@'));
  const left=autoWidth&&previous?Math.min(0,previous.bounds.x):0;
  const right=autoWidth&&previous?Math.max(natural.w,previous.bounds.x+previous.bounds.w):natural.w;
  const width=(right-left)*o.scale[0]*(autoWidth?profile.bandWidth:1);
@@ -50,8 +51,17 @@ export function punctuationFit(main:Paint,natural:{w:number;h:number},last:Block
  const height=explicit.includes('*')?localHeight:defaultBandHeight(last.source.value,natural,localHeight,profile);
  const baseline=cursor&&unshifted?unshifted.h+cursor[1]:natural.h;
  const y=o.gapExplicit?baseline+o.gap:advance(baseline,profile.gap,true);
- const nominal=rect(left+(autoWidth?(right-left-width)/2:cursor?.[0]??0),y,width,height);
- const fixed=o.gapExplicit||explicit.includes('@')||explicit.includes('r')||!!cursor;
+ let nominal=rect(left+(autoWidth?(right-left-width)/2:cursor?.[0]??0),y,width,height);
+ if(!o.docking&&!o.gapExplicit&&previous){
+  // Bands retain their separate envelope policy, but are placed by the
+  // same directional contact rule on Y. Fit/rotate first; authored @
+  // is applied only in the final paint. No automatic bending.
+  const grid=makeDockGrid(drawingContour(last.paint(nominal,undefined,{logical:true,rotateInSlot:true}).drawing,identity,false));
+  const body={slot:rect(0,0,natural.w,natural.h),grid:previous,reserved:false};
+  const target={slot:nominal,grid,reserved:false};
+  nominal={...nominal,y:directionalPosition([body],target,'v',-profile.bandOverlap,Math.max(0,baseline-height/2))};
+ }
+ const fixed=!o.docking||o.gapExplicit||explicit.includes('@')||explicit.includes('r')||!!cursor;
  // Slot is the pre-rotation band. Reserve the oriented envelope separately
  // (without applying author translation or affecting earlier glyphs).
  const extent=usesRotation(o.rotate)?(()=>{

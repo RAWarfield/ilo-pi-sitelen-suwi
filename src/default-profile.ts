@@ -21,16 +21,16 @@ export interface Setting {key:SettingKey;label:string;min:number;max:number;step
 const setting=(key:SettingKey,label:string,min:number,max:number,step:number,help:string):Setting=>({key,label,min,max,step,help});
 export const SETTINGS:ReadonlyArray<{label:string;settings:ReadonlyArray<Setting>}>= [
  {label:'Spacing & contact',settings:[
-  setting('gap','Nominal gap',-30,25,1,'Gap before optical docking. Negative values overlap. + overrides this within a group.'),
-  setting('dockRange','Along-lane search',0,3,.05,'Multiplier for the distance a new glyph can slide along the cursor axis.'),
-  setting('crossRange','Across-lane search',0,3,.05,'Multiplier for how far incoming glyphs may stagger across the cursor axis.'),
-  setting('overlap','Ordinary overlap',0,35,.5,'Target contact overlap in nominal units for ordinary neighboring glyphs.'),
-  setting('frameOverlap','Frame overlap',0,50,1,'Target overlap for a frame tucking against a preceding word.'),
-  setting('headOverlap','Head tuck overlap',0,75,1,'Target overlap when the renderer detects a projecting container head.'),
-  setting('whitespaceWeight','Seam whitespace penalty',0,2,.05,'Weight on gaps along shared contour scanlines. Higher values favor close seams.'),
-  setting('collisionWeight','Collision protection',.1,4,.05,'Weight on hidden identifying ink and excessive overlap. Lower permits deeper tucks.'),
+  setting('gap','Nominal gap',-30,25,1,'Directional contour gap in nominal units. Negative values overlap. For G1 this is the initial gap; + fixes box spacing.'),
+  setting('dockRange','Along-lane search',0,3,.05,'G1 only: multiplier for the distance a new glyph can slide along the cursor axis.'),
+  setting('crossRange','Across-lane search',0,3,.05,'G1 only: multiplier for how far incoming glyphs may stagger across the cursor axis.'),
+  setting('overlap','Ordinary overlap',0,35,.5,'G1 only: target contact overlap in nominal units for ordinary neighboring glyphs.'),
+  setting('frameOverlap','Frame overlap',0,50,1,'G1 only: target overlap for a frame tucking against a preceding word.'),
+  setting('headOverlap','Head tuck overlap',0,75,1,'G1 only: target overlap when the renderer detects a projecting container head.'),
+  setting('whitespaceWeight','Seam whitespace penalty',0,2,.05,'G1 only: weight on gaps along shared contour scanlines. Higher values favor close seams.'),
+  setting('collisionWeight','Collision protection',.1,4,.05,'G1 only: weight on hidden identifying ink and excessive overlap. Lower permits deeper tucks.'),
   {...setting('layerBias','Glyph layering',-1,1,1,'Paint order only: positioning and size are unchanged. Z overrides; explicit overlay arrangements keep source order.'),choices:[{value:0,label:'Frames behind words'},{value:1,label:'Incoming behind'},{value:-1,label:'Incoming in front'}]},
-  setting('deformation','Automatic bending',0,1,.05,'Strength of local contour bending. ^ overrides it.')
+  setting('deformation','Automatic bending',0,1,.05,'Strength of local contour bending during G1 docking. ^ overrides it.')
  ]},
  {label:'Container size & span',settings:[
   setting('spanStrength','Automatic lane span',0,1,.05,'How much a new frame fills a completed lane or group; backslash command overrides it.'),
@@ -63,8 +63,8 @@ export const SETTINGS:ReadonlyArray<{label:string;settings:ReadonlyArray<Setting
   setting('bandWidth','Band width',.65,1.15,.01,'Fraction of measured body width (centered when changed); explicit * overrides.'),
   setting('periodHeight','Period height / body',.05,.28,.01,'Height relative to the sentence body, subject to existing size limits.'),
   setting('clauseHeight','la height / body',.05,.35,.01,'Height relative to clause body, subject to existing size limits.'),
-  setting('bandOverlap','Band seam overlap',0,20,1,'Intended baseline contact overlap in units.'),
-  setting('bandTuck','Maximum band tuck',0,.85,.01,'Maximum automatic tuck as a fraction of band height.'),
+  setting('bandOverlap','Band seam overlap',0,20,1,'Directional baseline contact overlap in units.'),
+  setting('bandTuck','Maximum band tuck',0,.85,.01,'G1 only: maximum band tuck as a fraction of band height.'),
   {...setting('bandLayerBias','Punctuation layering',-1,1,1,'Paint order only: spacing, scale and tuck never change this choice. Z overrides.'),choices:[{value:0,label:'Behind text'},{value:-1,label:'In front of text'}]},
   setting('sentenceGap','Gap between sentences',-20,25,1,'Gap between completed clauses on the same source line.'),
   setting('columnGap','Gap between columns',0,60,1,'Gap between different source lines.')

@@ -16,7 +16,7 @@ export const COMMAND_CONTROL_KEYS=new Set<SettingKey>(Object.values(legacyKeys).
 function legacyValues(p:DefaultProfile,s:CommandScope):Modifier[]{
  if(s==='general'){
   const meld=p.meldMode===2?[2,p.meldCorner]:p.meldMode===3?[3,p.meldStart,p.meldEnd]:[p.meldMode];
-  return [make('v',[]),make('@@',[0]),make('#',[tidy(p.penWeight*100)]),make('^',[tidy(p.deformation*100)]),make('&&',meld,p.meldLayer as MeldLayer)];
+  return [make('v',[]),make('@@',[0]),make('g',[0]),make('#',[tidy(p.penWeight*100)]),make('^',[tidy(p.deformation*100)]),make('&&',meld,p.meldLayer as MeldLayer)];
  }
  if(s==='containers')return [make('&',[1,tidy(p.infixMax*100)]),make('|',[tidy(p.roundness*100)]),make('\\',[tidy(p.spanStrength*100)]),make('$',[p.frameMin,p.frameMultiCross])];
  return [];
@@ -31,7 +31,7 @@ function resetLegacy(p:Record<string,unknown>,scope:CommandScope,c?:Command){
 function storeLegacy(p:Record<string,unknown>,scope:CommandScope,m:Modifier):boolean{
  const [a,b,c]=m.args;
  if(scope==='general'){
-  if(m.command==='v'||m.command==='@@'&&a===0)return true;
+  if(m.command==='v'||(m.command==='@@'||m.command==='g')&&a===0)return true;
   if(m.command==='#'){p.penWeight=a/100;return true}
   if(m.command==='^'&&m.args.length===1){p.deformation=a/100;return true}
   if(m.command==='&&'){
