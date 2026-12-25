@@ -53,7 +53,7 @@ export const DIAGRAMS={
  ],
  q:[make('oneH twoQ2','A larger relative weight reserves more length on the horizontal sweep.',block(48,33,55,42,'one')+arrow(107,54,121,54)+block(125,33,110,42,'two')+line(48,86,103,86)+line(125,86,235,86))],
  '%':[make('one%2/1','Aspect ratio adjusts width relative to height; the nominal area stays the same.',pair(block(43,27,54,54,'one'),block(174,35,76,38,'one')))],
- '*':[make('one++10*150/75','Scale the whole reserved block and its padding in local axes.',pair(slot(33,18,72,72)+block(45,30,48,48,'one'),slot(165,27,108,54)+block(183,36,72,36,'one')))],
+ '*':[make('one++10*150/75','Scale the whole reserved block and its padding in local axes.',pair(slot(33,18,72,72)+block(45,30,48,48,'one'),slot(165,27,108,54)+block(183,36,72,36,'one'))),make('one*200[two]','Only the enclosure frame grows; the child stays its original size.',pair(frame(48,28,56,52,'one')+block(62,50,28,24,'two'),frame(155,4,112,100,'one')+block(197,45,28,24,'two'))),make('one[two]*200','After the bracket both frame and child grow.',pair(frame(48,28,56,52,'one')+block(62,50,28,24,'two'),frame(155,4,112,100,'one')+block(183,43,56,48,'two')))],
  r:[make('oneR90','Rotate the complete allocation clockwise.',pair(oriented(38,30,78,48),oriented(189,15,48,78,'tr')))],
  '~':[
   make('one~0','Reflect left to right.',pair(oriented(44,25,56,56),oriented(180,25,56,56,'tr'))),
@@ -75,6 +75,7 @@ export const DIAGRAMS={
   make('oneC270','The same body with its head on the left.',block(106,36,68,62,'one')+rect(83,52,25,28,'diagram-ink',7))
  ],
  '@':[make('one@20/15','Translation moves the glyph after allocation. Positive X is right; positive Y is down.',slot(84,18,65,65)+block(104,33,65,65,'one')+arrow(88,47,101,58))],
+ '@@':[make('one@20/15H@@ two','After translating one, the next cursor follows the same offset.',slot(50,16,46,46)+block(70,31,46,46,'one')+arrow(120,54,135,54)+block(139,31,46,46,'two')+slot(119,16,46,46)),make('one@20/15H@@0 two','With snapping disabled, two remains aligned with the original cursor.',slot(50,16,46,46)+block(70,31,46,46,'one')+arrow(98,24,116,24)+block(119,16,46,46,'two'))],
  '=':[
   make('one%2/1F1=-1/0','Align the artwork to the left of its slot.',slot(80,24,120,60)+block(80,24,60,60,'one')),
   make('one%2/1F1=0/0','Center the artwork within its slot.',slot(80,24,120,60)+block(110,24,60,60,'one')),

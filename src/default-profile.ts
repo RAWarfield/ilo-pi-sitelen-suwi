@@ -1,3 +1,4 @@
+import {normalizeCommandDefaults,type CommandDefaults} from './command-profile.js';
 /** Tunable policy values, in nominal glyph units (100 = one word) or fractions.
  * This module has no DOM, glyph, or layout dependencies. Built-in values are
  * immutable and constitute the comparison baseline. */
@@ -12,9 +13,10 @@ export const BUILTIN_DEFAULTS=Object.freeze({
  sentenceGap:-1, columnGap:16,
  meldMode:0, meldLayer:0, meldTolerance:2, meldCorner:315, meldStart:315, meldEnd:45
 });
-export type DefaultProfile=Readonly<{[K in keyof typeof BUILTIN_DEFAULTS]:number}>;
-export type GeometryProfile=Omit<DefaultProfile,'layerBias'|'bandLayerBias'|'meldMode'|'meldLayer'|'meldTolerance'|'meldCorner'|'meldStart'|'meldEnd'>;
-export type SettingKey=keyof DefaultProfile;
+export type NumericProfile=Readonly<{[K in keyof typeof BUILTIN_DEFAULTS]:number}>;
+export type DefaultProfile=NumericProfile&{readonly commandDefaults?:CommandDefaults};
+export type GeometryProfile=Omit<NumericProfile,'layerBias'|'bandLayerBias'|'meldMode'|'meldLayer'|'meldTolerance'|'meldCorner'|'meldStart'|'meldEnd'>;
+export type SettingKey=keyof NumericProfile;
 export interface Setting {key:SettingKey;label:string;min:number;max:number;step:number;help:string;choices?:ReadonlyArray<{value:number;label:string}>}
 const setting=(key:SettingKey,label:string,min:number,max:number,step:number,help:string):Setting=>({key,label,min,max,step,help});
 export const SETTINGS:ReadonlyArray<{label:string;settings:ReadonlyArray<Setting>}>= [
@@ -116,7 +118,8 @@ export function validateProfile(raw:unknown):DefaultProfile{
   if(!Object.hasOwn(raw,s.key))continue;
   result[s.key]=validateSetting(s,(raw as Record<string,unknown>)[s.key]);
  }
- return Object.freeze(result);
+ const commandDefaults=normalizeCommandDefaults((raw as Record<string,unknown>).commandDefaults);
+ return Object.freeze({...result,...(Object.keys(commandDefaults).length?{commandDefaults}:{})});
 }
-export function profileKey(p:DefaultProfile):string{return JSON.stringify(flatSettings.map(s=>p[s.key]))}
-export function isBaseline(p:DefaultProfile){return flatSettings.every(s=>p[s.key]===BUILTIN_DEFAULTS[s.key])}
+export function profileKey(p:DefaultProfile):string{return JSON.stringify([flatSettings.map(s=>p[s.key]),p.commandDefaults??{}])}
+export function isBaseline(p:DefaultProfile){return flatSettings.every(s=>p[s.key]===BUILTIN_DEFAULTS[s.key])&&!Object.keys(p.commandDefaults??{}).length}

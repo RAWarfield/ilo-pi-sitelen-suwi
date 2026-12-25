@@ -8,6 +8,7 @@ import {frameEnvelope} from './frame-envelope.js';
 import {frameStyleFor} from './frame-style.js';
 import {fittedInterior,permitsAutomaticBodyWarp} from './frame-body-fit.js';
 import {activeWarp,warpBounds} from './deformation.js';
+import {frameTransform,type FrameTransform} from './frame-transform.js';
 import {capsuleInterior} from './capsule-shape.js';
 import {fitInterior,interiorRegion,infixSamples,capsuleRegion,containsPlaced,type InfixConstraints} from './enclosure-fit.js';
 export {INFIX_SCALE,infixArea} from './enclosure-fit.js';
@@ -18,13 +19,14 @@ function constraints(node:Node,o:Options,profile:GeometryProfile):InfixConstrain
  return {rectangular:o.enclosureFit===false,lockSize:mods.some(c=>['%','f','q'].includes(c))||node.children.length===1&&mods.includes('*')||!!o.padding?.some(n=>n!==0),
   lockPosition:mods.includes('@')||mods.includes('='),limit:o.infixLimit,clearance:profile.infixClearance*penWeight(o.pen),compactMax:profile.infixMax,distortionPenalty:profile.infixDistortion};
 }
-export function containerContent(frame:Asset,inner:Content,locks:InfixConstraints,onFallback?:()=>void,manualWarp=false,pen?:PenStyle,roundness?:number,meld?:MeldSpec,orientation?:OrientationSpec):Content{
+export function containerContent(frame:Asset,inner:Content,locks:InfixConstraints,onFallback?:()=>void,manualWarp=false,pen?:PenStyle,roundness?:number,meld?:MeldSpec,orientation?:OrientationSpec,frameOnly?:FrameTransform):Content{
  const sourceHint=frame.inner??[.12,.12,.76,.76],samples=infixSamples(inner);
  locks={...locks,compact:true};
  // Resolve body geometry from the actual unscaled slot. This cache is
  // local to the selected vector; no slot can trigger another X lookup.
  const cache=new Map<string,{styled:ReturnType<typeof frameStyleFor>;p:readonly number[];region:ReturnType<typeof interiorRegion>;rigid:Rect;warps:Map<string,Rect>}>();
- return {natural:inner.natural,deformable:!!frame.ink&&!!frame.faces,draw:(box,warp)=>{
+ return {natural:inner.natural,deformable:!!frame.ink&&!!frame.faces,draw:(outer,warp)=>{
+  const box=frameOnly?frameOnly.baseBox(outer):outer;
   const key=box.w.toFixed(3)+'/'+box.h.toFixed(3);
   let g=cache.get(key);
   if(!g){
@@ -49,12 +51,15 @@ export function containerContent(frame:Asset,inner:Content,locks:InfixConstraint
   const frameBounds=activeWarp(warp)?warpBounds(box,warp):box;
   const original={kind:'asset' as const,asset:frame,box,pen,...(meld?{meld}:{}),frameStyle:styled,...(activeWarp(warp)?{warp}:{})};
   const oriented=orientArtwork(original,orientation);
-  return {drawing:{kind:'group',children:[oriented?.drawing??original,content.drawing]},bounds:union([frameBounds,...(oriented?[oriented.bounds]:[]),content.bounds])};
+  const framePaint=oriented??{drawing:original,bounds:frameBounds};
+  const finished=frameOnly?frameOnly.finish(framePaint,box,outer):framePaint;
+  return {drawing:{kind:'group',children:[finished.drawing,content.drawing]},bounds:union([...(frameOnly?[]:[frameBounds]),finished.bounds,content.bounds])};
  }};
 }
-export function capsuleContent(inner:Content,locks:InfixConstraints,onFallback?:()=>void,pen?:PenStyle,meld?:MeldSpec):Content{
+export function capsuleContent(inner:Content,locks:InfixConstraints,onFallback?:()=>void,pen?:PenStyle,meld?:MeldSpec,frameOnly?:FrameTransform):Content{
  const samples=infixSamples(inner),cache=new Map<number,Rect>();
- return {natural:inner.natural,draw:box=>{
+ return {natural:frameOnly?.natural??inner.natural,draw:outer=>{
+  const box=frameOnly?frameOnly.baseBox(outer):outer;
   const aspect=Math.min(1,Math.max(.001,box.w/box.h));
   let target=cache.get(aspect);
   if(!target){
@@ -62,10 +67,12 @@ export function capsuleContent(inner:Content,locks:InfixConstraints,onFallback?:
    cache.set(aspect,target);
   }
   const content=inner.draw(rect(box.x+box.w*target.x/100,box.y+box.h*target.y/100,box.w*target.w/100,box.h*target.h/100));
-  return {drawing:{kind:'group',children:[{kind:'capsule',box,pen,...(meld?{meld}:{})},content.drawing]},bounds:union([box,content.bounds])};
+  const framePaint={drawing:{kind:'capsule' as const,box,pen,...(meld?{meld}:{})},bounds:box};
+  const finished=frameOnly?frameOnly.finish(framePaint,box,outer):framePaint;
+  return {drawing:{kind:'group',children:[finished.drawing,content.drawing]},bounds:union([finished.bounds,content.bounds])};
  }};
 }
-export function enclose(node:Node,o:Options,inside:Content,glyphs:GlyphResolver,report:Report,profile:GeometryProfile=BUILTIN_DEFAULTS):Content{
+export function enclose(node:Node,o:Options,inside:Content,glyphs:GlyphResolver,report:Report,profile:GeometryProfile=BUILTIN_DEFAULTS,frameOptions?:Options):Content{
  const pad=o.padding??[0,0,0,0],natural=expand(inside.natural,pad),locks=constraints(node,o,profile);
  let warned=false;
  const onFallback=()=>{if(!warned&&(locks.lockSize&&locks.lockPosition)){
@@ -77,13 +84,14 @@ export function enclose(node:Node,o:Options,inside:Content,glyphs:GlyphResolver,
  }};
  if(node.kind==='capsule'){
   if(o.variant!==undefined&&o.variant!==0)report(node,'Capsule has no alternate artwork.');
-  return capsuleContent(padded,locks,onFallback,o.pen,o.meld);
+  return capsuleContent(padded,locks,onFallback,o.pen,o.meld,frameTransform(natural,frameOptions));
  }
  const n=node.kind==='cartouche'?'cartouche':node.value!;
  if(o.phonetic)report(node,'Bare X is for word syllabification; use numbered X variants for a frame.');
  // Resolve the fixed artwork once. The ratios below are solely for geometry and infix fitting.
  const ratio=padded.natural.w/padded.natural.h;
  const envelope=frameEnvelope(node,o,natural,profile);
+ const frameOnly=frameTransform(envelope,frameOptions);
  const finalRatio=(o.aspect??(envelope.w/envelope.h))*o.scale[0]/o.scale[1];
  locks.physicalAspect=finalRatio/ratio;
  const w=o.aspect?Math.sqrt(envelope.w*envelope.h*o.aspect):envelope.w;
@@ -92,16 +100,16 @@ export function enclose(node:Node,o:Options,inside:Content,glyphs:GlyphResolver,
  const frame=selectPremadeFrame(glyphs,n,o.variant);
  if(!frame){report(node,'No container '+n+(o.variant!==undefined?' X'+o.variant:'')+'.');return padded}
  if(o.orientation&&!orientableComponent(frame,o.orientation.index))report(node,'No orientable component '+o.orientation.index+' for '+frame.id+'.','warning');
- const regular=containerContent(frame,padded,locks,onFallback,!!o.warp,o.pen,o.roundness,o.meld,o.orientation);
+ const regular=containerContent(frame,padded,locks,onFallback,!!o.warp,o.pen,o.roundness,o.meld,o.orientation,frameOnly);
  const stretched=new Map<string,Content>();
- return {...regular,natural:envelope,dockingDepth:n==='tawa'&&o.enclosureFit!==false&&(/tawa-(single|vertical)$/.test(frame.id))?.42:undefined,crossSpan:true,preferredSpanAspect:n==='e'?Math.max(profile.eAspect,ratio*1.25):undefined,draw:(box,warp,hint)=>{
-  if(!hint?.span)return regular.draw(box,warp);
+ return {...regular,natural:frameOnly?.natural??envelope,dockingDepth:n==='tawa'&&o.enclosureFit!==false&&(/tawa-(single|vertical)$/.test(frame.id))?.42:undefined,crossSpan:!frameOnly,preferredSpanAspect:n==='e'?Math.max(profile.eAspect,ratio*1.25):undefined,draw:(box,warp,hint)=>{
+  if(!hint?.span||frameOnly)return regular.draw(box,warp);
   const width=box.w*o.scale[0],height=box.h*o.scale[1],actual=width/height;
   const key=[width.toFixed(3),height.toFixed(3)].join('/');
   let c=stretched.get(key);
   if(!c){
    const local={...locks,adaptiveAspect:true,physicalAspect:actual/ratio,physicalSize:{w:width,h:height}};
-   c=containerContent(frame,padded,local,onFallback,!!o.warp,o.pen,o.roundness,o.meld,o.orientation);
+   c=containerContent(frame,padded,local,onFallback,!!o.warp,o.pen,o.roundness,o.meld,o.orientation,frameOnly);
    stretched.set(key,c);
   }
   return c.draw(box,warp);

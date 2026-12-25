@@ -1,5 +1,6 @@
 import type {Command, Diagnostic, MeldLayer, Modifier, Node, ParseResult} from './contracts.js';
-import {COMMANDS} from './commands.js';
+import {COMMANDS} from './command-registry.js';
+import {FRAME_TRANSFORMS} from './frame-scope.js';
 /** Syntax only: no glyph data or positions. Recovery preserves valid siblings while typing. */
 export function parse(text:string):ParseResult{
  const diagnostics:Diagnostic[]=[];let i=0;let count=0;
@@ -13,6 +14,7 @@ export function parse(text:string):ParseResult{
    const start=i++;
    if(cmd==='+'){while(text[i]==='+'&&cmd.length<3){cmd+='+';i++}}
    if(cmd==='&'&&text[i]==='&'){cmd+='&';i++}
+   if(cmd==='@'&&text[i]==='@'){cmd+='@';i++}
    // A filter prefix belongs to the meld itself, never to Z or scale.
    let meldLayer:MeldLayer|undefined;
    if(cmd==='&&'&&/^[<>*]\d/.test(text.slice(i))){meldLayer=text[i]==='>'?1:text[i]==='<'?-1:0;i++}
@@ -47,9 +49,13 @@ export function parse(text:string):ParseResult{
     if(m){kind='word';value=m[0].toLowerCase();i+=m[0].length}
    }
    if(!kind){issue('Unexpected character '+JSON.stringify(c)+'.',start);i++;continue}
-   let mods=modifiers();
-   if(kind==='word'&&text[i]==='['){kind='container';i++;children=list(']',depth+1);mods=[...mods,...modifiers()]}
-   nodes.push({kind,value,children,modifiers:mods,span:{start,end:i}});
+   let mods=modifiers(),frameModifiers:Modifier[]|undefined;
+   if(kind==='word'&&text[i]==='['){
+    kind='container';i++;children=list(']',depth+1);
+    frameModifiers=mods.filter(m=>FRAME_TRANSFORMS.has(m.command));
+    mods=[...mods.filter(m=>!FRAME_TRANSFORMS.has(m.command)),...modifiers()];
+   }
+   nodes.push({kind,value,children,modifiers:mods,...(frameModifiers?.length?{frameModifiers}:{}),span:{start,end:i}});
   }
   if(close)issue('Missing closing '+close+'.',Math.max(0,i-1),i);
   return nodes;

@@ -1,7 +1,7 @@
 import type {MeldLayer,MeldSpec} from './contracts.js';
 import type {DefaultProfile} from './default-profile.js';
 export const corners=[45,135,225,315] as const;
-const angle=(n:number)=>Number.isFinite(n)&&Math.abs(n)<=360;
+const angle=(n:number)=>Number.isFinite(n);
 export const normAngle=(a:number)=>((a%360)+360)%360;
 const corner=(n:number)=>angle(n)&&corners.some(c=>c===normAngle(n));
 export function isMeldArgs(a:number[]):boolean{

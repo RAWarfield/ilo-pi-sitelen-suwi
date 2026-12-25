@@ -217,3 +217,5 @@ figcaption{font-size:.875rem;font-weight:600;color:var(--muted);margin-bottom:.3
  .variant-grid{grid-template-columns:repeat(auto-fill,minmax(100px,1fr))}
  #variant-status{width:100%;margin-left:0}
 }
+
+.command-string-label{display:block;font-weight:600;margin-top:.6rem}.command-string{display:block;width:100%;resize:vertical;min-height:3.5rem;box-sizing:border-box;font:inherit;font-family:monospace;padding:.45rem;border:1px solid var(--control-border);border-radius:5px;background:var(--surface);color:var(--text)}.command-string[aria-invalid=true]{border-color:var(--error)}.command-parameters{padding-left:.5rem}.parameter-name{display:block;font-size:.85rem;margin:.2rem 0}.setting-subheading{font-size:.94rem;margin:.9rem 0 .4rem}

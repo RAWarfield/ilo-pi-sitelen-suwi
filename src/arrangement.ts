@@ -7,8 +7,9 @@ import {groupCrossOffset} from './group-edge-alignment.js';
 import {spanContainer,spanAlongGroup} from './lane-span.js';
 import {edgeCandidates} from './deformation.js';
 import {DockingState,type DockItem,type Bounds} from './docking.js';
+import {snappedSlots,addOffset,snapDelta,shiftRect,type Offset} from './cursor-snap.js';
 /** Produces slots only. Knows nothing of glyph artwork or text parsing. */
-export interface SlotPlan {preferred:Size;slots:(area:Rect)=>Rect[];warps?:Array<Warp|undefined>;spans?:boolean[]}
+export interface SlotPlan {preferred:Size;slots:(area:Rect)=>Rect[];warps?:Array<Warp|undefined>;spans?:boolean[];cursorOffset?:Offset;unshiftedNatural?:Size}
 const weighted=(b:Block):Size=>({w:b.preferred.w*Math.sqrt(b.options.weight),h:b.preferred.h*Math.sqrt(b.options.weight)});
 /** Scope-local cursor: the first glyph sets the sweep axis (default V).
  * Its direction packs siblings along that axis. The opposite direction
@@ -27,7 +28,8 @@ function lanePlan(blocks:Block[],initial:Direction,gap:number,manualGap:boolean,
  const horizontal=axis==='h';
  const boxes:Rect[]=[],warps:Array<Warp|undefined>=[],spans:boolean[]=[];
  let along=0,cross=0,laneExtent=0,lane=0,laneEnd=0,laneMinCross=0,laneLength=0,completedAlong=0,completedCross=0;
- let previous:DockItem|undefined;
+ let previous:DockItem|undefined,physicalPrevious:DockItem|undefined;
+ let carry:Offset=[0,0];
  const dock=new DockingState(profile);
  for(const [i,b] of blocks.entries()){
   const newLane=i>0&&edges[i-1]!==axis;
@@ -35,7 +37,7 @@ function lanePlan(blocks:Block[],initial:Direction,gap:number,manualGap:boolean,
    completedAlong=laneLength;completedCross=laneExtent;laneLength=0;
    laneMinCross=cross+laneExtent*.5;
    cross=manualGap?cross+advance(laneExtent,gap):Math.max(laneMinCross,laneEnd+gap);
-   along=0;laneExtent=0;laneEnd=cross;lane++;previous=undefined;
+   along=0;laneExtent=0;laneEnd=cross;lane++;previous=undefined;physicalPrevious=undefined;
   }
   // Q changes this glyph's allocation along the sweep axis only.
   const size={w:safe(b.preferred.w*(horizontal?b.options.weight:1)),h:safe(b.preferred.h*(horizontal?1:b.options.weight))};
@@ -48,10 +50,11 @@ function lanePlan(blocks:Block[],initial:Direction,gap:number,manualGap:boolean,
   const headTuck=deepCap||!!b.dockingDepth&&((!horizontal&&!!previous)||(horizontal&&newLane))&&!manualGap&&!reservesFit(b);
   const tuckDepth=b.dockingDepth??(deepCap?.55:.20);
   const groupOffset=groupCrossOffset(b,blocks[i-1],previous?.slot,allocation.size,horizontal,manualGap||reservesFit(b));
-  const nominal=horizontal?rect(along,cross+groupOffset,w,h):rect(cross+groupOffset,along,w,h);
+  const logicalNominal=horizontal?rect(along,cross+groupOffset,w,h):rect(cross+groupOffset,along,w,h);
+  const nominal=shiftRect(logicalNominal,carry);
   if(manualGap){
-   boxes.push(nominal);warps.push(undefined);laneLength=Math.max(laneLength,along+(horizontal?w:h));along+=advance(horizontal?w:h,gap,!manualGap);
-   laneExtent=Math.max(laneExtent,horizontal?h:w);continue;
+   boxes.push(logicalNominal);warps.push(undefined);laneLength=Math.max(laneLength,along+(horizontal?w:h));along+=advance(horizontal?w:h,gap,!manualGap);
+   laneExtent=Math.max(laneExtent,horizontal?h:w);carry=addOffset(carry,snapDelta(b));continue;
   }
   const reserved=reservesFit(b),shape=blockContour(b,nominal,undefined,hint);
   // First glyph anchors the document. The first member of each new lane
@@ -67,29 +70,31 @@ function lanePlan(blocks:Block[],initial:Direction,gap:number,manualGap:boolean,
   if(i===0||reserved){loA=hiA=along;loC=hiC=cross}
   if(previous?.reserved){loA=hiA=along}
   hiA=Math.max(loA,hiA);hiC=Math.max(loC,hiC);
-  const bounds:Bounds=horizontal?{minX:loA,maxX:hiA,minY:loC,maxY:hiC}:{minX:loC,maxX:hiC,minY:loA,maxY:hiA};
+  const localBounds:Bounds=horizontal?{minX:loA,maxX:hiA,minY:loC,maxY:hiC}:{minX:loC,maxX:hiC,minY:loA,maxY:hiA};
+  const bounds:Bounds={minX:localBounds.minX+carry[0],maxX:localBounds.maxX+carry[0],minY:localBounds.minY+carry[1],maxY:localBounds.maxY+carry[1]};
   const strength=b.options.deformation??parentStrength??profile.deformation;
   const alternatives=(!reserved&&b.deformable&&!b.options.warp&&i>0)?
    edgeCandidates(axis,!!previous,lane>0,strength).filter(warp=>!b.source.modifiers.some(m=>m.command==='*')||warp.every(v=>v>=0)).flatMap(warp=>{
     const s=blockContour(b,nominal,warp,hint);return s?[{shape:s,warp}]:[];
    }):[];
-  const entry=dock.place({nominal,axis,lane,headTuck,frameTuck,primary:previous,reserved:reserved||!shape,
+  const entry=dock.place({nominal,axis,lane,headTuck,frameTuck,primary:physicalPrevious,reserved:reserved||!shape,
     shape,bounds,alternatives});
-  const slot=entry.slot;boxes.push(slot);warps.push(entry.warp);
+  const slot=shiftRect(entry.slot,[-carry[0],-carry[1]]);boxes.push(slot);warps.push(entry.warp);
   laneLength=Math.max(laneLength,horizontal?slot.x+slot.w:slot.y+slot.h);
   along=(horizontal?slot.x:slot.y)+advance(horizontal?slot.w:slot.h,gap,true);
   const end=horizontal?slot.y+slot.h:slot.x+slot.w;
   laneEnd=Math.max(laneEnd,end);laneExtent=Math.max(laneExtent,horizontal?h:w);
   // The first glyph in a docked lane establishes its cross anchor.
   if(!previous)cross=horizontal?slot.y:slot.x;
-  previous=entry;
+  physicalPrevious=entry;previous={...entry,slot};carry=addOffset(carry,snapDelta(b));
  }
- const natural=union(boxes),preferred={w:natural.w,h:natural.h};
- // A parent may deliberately fit/resize the entire group. At its own
- // natural size, every sibling keeps its exact preferred slot.
- return {preferred,warps,spans,slots:area=>boxes.map(b=>rect(
-  area.x+(b.x-natural.x)*(area.w/preferred.w),
-  area.y+(b.y-natural.y)*(area.h/preferred.h),
+ const natural=union(boxes),unshifted={w:natural.w,h:natural.h};
+ const anchored=boxes.map(b=>rect(b.x-natural.x,b.y-natural.y,b.w,b.h));
+ const snap=snappedSlots(blocks,anchored),preferred=snap?.preferred??unshifted;
+ // The parent fits the entire completed scope. At natural size the
+ // individual committed slots and any accumulated translations are exact.
+ return {preferred,warps,spans,...(snap?{cursorOffset:snap.offset,unshiftedNatural:unshifted}:{}),slots:area=>(snap?.slots??anchored).map(b=>rect(
+  area.x+b.x*(area.w/preferred.w),area.y+b.y*(area.h/preferred.h),
   b.w*(area.w/preferred.w),b.h*(area.h/preferred.h)
  ))};
 }

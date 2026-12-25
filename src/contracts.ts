@@ -1,10 +1,10 @@
 /** Shared data contracts. No runtime dependencies. All layout lengths are nominal glyph units (100 = 1). */
-export type Command = 'x'|'h'|'v'|'d'|'q'|'%'|'*'|'r'|'~'|'f'|'c'|'@'|'='|'+'|'++'|'+++'|'z'|'y'|'b'|'^'|'&'|'&&'|'#'|'|'|'\\'|'$';
+export type Command = 'x'|'h'|'v'|'d'|'q'|'%'|'*'|'r'|'~'|'f'|'c'|'@'|'@@'|'='|'+'|'++'|'+++'|'z'|'y'|'b'|'^'|'&'|'&&'|'#'|'|'|'\\'|'$';
 export interface Span { start:number; end:number }
 export interface Diagnostic { severity:'error'|'warning'; message:string; span:Span }
 export interface Modifier { command:Command; args:number[]; span:Span; meldLayer?:MeldLayer }
 export type Direction='h'|'v';
-export interface Node { kind:'word'|'group'|'container'|'cartouche'|'capsule'|'spacer'|'punctuation'|'linebreak'; value?:string; children:Node[]; modifiers:Modifier[]; span:Span }
+export interface Node { kind:'word'|'group'|'container'|'cartouche'|'capsule'|'spacer'|'punctuation'|'linebreak'; value?:string; children:Node[]; modifiers:Modifier[]; frameModifiers?:Modifier[]; span:Span }
 export interface ParseResult { nodes:Node[]; diagnostics:Diagnostic[] }
 export type Size={w:number;h:number};
 export type Rect=Size&{x:number;y:number};
@@ -33,7 +33,7 @@ export type MeldSpec={mode:0}|{mode:1;contacts?:[number,number];layer?:MeldLayer
 export interface Options {
  direction?:Direction; variant?:number; phonetic:boolean; arrangement:number; weight:number; aspect?:number;
  scale:[number,number]; rotate:number; reflect?:number; fit:number;
- translate:[number,number]; align:[number,number]; gap:number; gapExplicit?:boolean; padding?:Insets; margin:Insets;
+ translate:[number,number]; cursorSnap?:boolean; cursorTranslation?:[number,number]; align:[number,number]; gap:number; gapExplicit?:boolean; padding?:Insets; margin:Insets;
  layer:number; layerExplicit?:boolean; overflow:number; orientation?:OrientationSpec; attach?:[number,number];
  enclosureFit?:boolean; infixLimit?:number; deformation?:number; warp?:Warp; pen?:PenStyle; roundness?:number; laneSpan?:number; frameEnvelope?:[number,number]; meld?:MeldSpec;
 }
@@ -47,5 +47,5 @@ export interface Block {
 export interface LayoutResult { drawing:Drawing; bounds:Rect; diagnostics:Diagnostic[] }
 
 export interface Paint { drawing:Drawing; bounds:Rect }
-export interface Content { natural:Size; deformable?:boolean; dockingDepth?:number; preferredSpanAspect?:number; crossSpan?:boolean; draw:(box:Rect,warp?:Warp,hint?:PaintHint)=>Paint }
+export interface Content { natural:Size; cursorOffset?:[number,number]; unshiftedNatural?:Size; deformable?:boolean; dockingDepth?:number; preferredSpanAspect?:number; crossSpan?:boolean; draw:(box:Rect,warp?:Warp,hint?:PaintHint)=>Paint }
 export type Report=(node:Node,message:string,severity?:Diagnostic['severity'])=>void;

@@ -1,11 +1,12 @@
 import type {Block,Direction,Options} from './contracts.js';
+import {hasOffset,snapDelta} from './cursor-snap.js';
 
 /** A plain parenthesis may spell a lane of otherwise-flat cursor notation.
  * Layer modifiers do not decide whether that lane is flattened for geometry.
  * Scope information is carried separately to the painter. */
 function singleLane(b:Block):{axis:Direction;children:Block[]}|undefined{
  const children=b.laneChildren;
- if(!children?.length||children.some(c=>c.options.overflow!==0))return;
+ if(!children?.length||children.some(c=>c.options.overflow!==0||hasOffset(snapDelta(c))))return;
  const axis=children[0].options.direction??'v';
  let d=axis;
  for(const c of children.slice(0,-1)){d=c.options.direction??d;if(d!==axis)return}

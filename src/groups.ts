@@ -22,7 +22,7 @@ export function groupContent(blocks:Block[],o:Options,report?:Report,initialDire
  if(blocks[0]?.options.overflow===2)report?.(blocks[0].source,'Y2 has no preceding sibling to use as its mask.','warning');
  const {members,paintScopes}=transparentLanes(blocks,o,initialDirection);
  const plan=arrange(members,o,initialDirection,profile);
- return {natural:plan.preferred,draw:area=>{
+ return {natural:plan.preferred,cursorOffset:plan.cursorOffset,unshiftedNatural:plan.unshiftedNatural,draw:area=>{
   const children=plan.slots(area).map((slot,i)=>members[i].paint(slot,plan.warps?.[i],{span:plan.spans?.[i]}));
   return compose(scopedPaint(children,paintScopes,profile),o.arrangement===0&&!o.attach,profile);
  }};

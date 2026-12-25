@@ -7,6 +7,7 @@ import {gridDamage,makeDockGrid,moveGrid,type DockGrid} from './docking-grid.js'
 import {defaultBandHeight} from './band-envelope.js';
 import {identity} from './affine.js';
 import {advance} from './spacing.js';
+import type {Offset} from './cursor-snap.js';
 
 
 /** Punctuation is a common baseline, not another ordinary glyph.
@@ -35,7 +36,7 @@ export interface BandPlan {slot:Rect;warp?:Warp;extent?:Rect}
 /** A sentence-ending mark fits to the already committed bottom contours.
  * The sentence is read-only. Explicit gap, rotation and translation lock
  * the nominal placement. Existing scale remains relative to sentence width. */
-export function punctuationFit(main:Paint,natural:{w:number;h:number},last:Block,profile:GeometryProfile=BUILTIN_DEFAULTS):BandPlan{
+export function punctuationFit(main:Paint,natural:{w:number;h:number},last:Block,profile:GeometryProfile=BUILTIN_DEFAULTS,cursor?:Offset,unshifted?:{w:number;h:number}):BandPlan{
  const o=last.options,explicit=last.source.modifiers.map(m=>m.command);
  const previous=makeDockGrid(drawingContour(main.drawing,identity,false));
  // Preserve ordinary full-width baseline. If explicit body geometry
@@ -47,9 +48,10 @@ export function punctuationFit(main:Paint,natural:{w:number;h:number},last:Block
  // Slightly flatter default band, while explicit * retains exact old height.
  const localHeight=(last.localPreferred??last.preferred).h;
  const height=explicit.includes('*')?localHeight:defaultBandHeight(last.source.value,natural,localHeight,profile);
- const y=o.gapExplicit?natural.h+o.gap:advance(natural.h,profile.gap,true);
- const nominal=rect(left+(autoWidth?(right-left-width)/2:0),y,width,height);
- const fixed=o.gapExplicit||explicit.includes('@')||explicit.includes('r');
+ const baseline=cursor&&unshifted?unshifted.h+cursor[1]:natural.h;
+ const y=o.gapExplicit?baseline+o.gap:advance(baseline,profile.gap,true);
+ const nominal=rect(left+(autoWidth?(right-left-width)/2:cursor?.[0]??0),y,width,height);
+ const fixed=o.gapExplicit||explicit.includes('@')||explicit.includes('r')||!!cursor;
  // Slot is the pre-rotation band. Reserve the oriented envelope separately
  // (without applying author translation or affecting earlier glyphs).
  const extent=usesRotation(o.rotate)?(()=>{
