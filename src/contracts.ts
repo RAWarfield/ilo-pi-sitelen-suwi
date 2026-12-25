@@ -39,9 +39,9 @@ export interface Options {
 }
 export type Drawing={kind:'asset';asset:Asset;box:Rect;warp?:Warp;pen?:PenStyle;frameStyle?:FrameStyle;meld?:MeldSpec}|{kind:'capsule';box:Rect;pen?:PenStyle;meld?:MeldSpec}|{kind:'group';children:Drawing[];componentAssembly?:boolean;paintOrder?:number[];transform?:string;matrix?:Affine;clip?:Rect;mask?:Drawing}|{kind:'placeholder';box:Rect;label:string};
 export interface Placed { drawing:Drawing; bounds:Rect; layer:number; layerExplicit?:boolean; paintRole?:'punctuation'|'frame'|'word'; overflow:number }
-export interface PaintHint {span?:boolean}
+export interface PaintHint {span?:boolean;rotateInSlot?:boolean}
 export interface Block {
- preferred:Size; options:Options; source:Node; laneChildren?:Block[]; deformable?:boolean; dockingDepth?:number; preferredSpanAspect?:number; crossSpan?:boolean; spanSuppressed?:boolean;
+ preferred:Size; localPreferred?:Size; options:Options; source:Node; laneChildren?:Block[]; deformable?:boolean; dockingDepth?:number; preferredSpanAspect?:number; crossSpan?:boolean; spanSuppressed?:boolean;
  paint:(slot:Rect,warp?:Warp,hint?:PaintHint)=>Placed;
 }
 export interface LayoutResult { drawing:Drawing; bounds:Rect; diagnostics:Diagnostic[] }

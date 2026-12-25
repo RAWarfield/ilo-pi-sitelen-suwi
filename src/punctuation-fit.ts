@@ -1,6 +1,7 @@
 import {BUILTIN_DEFAULTS,type GeometryProfile} from './default-profile.js';
 import type {Block,Paint,Rect,Warp} from './contracts.js';
-import {rect} from './geometry.js';
+import {expand,rect,withInsets} from './geometry.js';
+import {rotatedBox,usesRotation} from './rotation-fit.js';
 import {drawingContour} from './contours.js';
 import {gridDamage,makeDockGrid,moveGrid,type DockGrid} from './docking-grid.js';
 import {defaultBandHeight} from './band-envelope.js';
@@ -30,7 +31,7 @@ export function baselineContact(body:DockGrid,band:DockGrid,profile:GeometryProf
  return count?total/count+3*(1-contact/count):100;
 }
 
-export interface BandPlan {slot:Rect;warp?:Warp}
+export interface BandPlan {slot:Rect;warp?:Warp;extent?:Rect}
 /** A sentence-ending mark fits to the already committed bottom contours.
  * The sentence is read-only. Explicit gap, rotation and translation lock
  * the nominal placement. Existing scale remains relative to sentence width. */
@@ -44,11 +45,18 @@ export function punctuationFit(main:Paint,natural:{w:number;h:number},last:Block
  const right=autoWidth&&previous?Math.max(natural.w,previous.bounds.x+previous.bounds.w):natural.w;
  const width=(right-left)*o.scale[0]*(autoWidth?profile.bandWidth:1);
  // Slightly flatter default band, while explicit * retains exact old height.
- const height=explicit.includes('*')?last.preferred.h:defaultBandHeight(last.source.value,natural,last.preferred.h,profile);
+ const localHeight=(last.localPreferred??last.preferred).h;
+ const height=explicit.includes('*')?localHeight:defaultBandHeight(last.source.value,natural,localHeight,profile);
  const y=o.gapExplicit?natural.h+o.gap:advance(natural.h,profile.gap,true);
  const nominal=rect(left+(autoWidth?(right-left-width)/2:0),y,width,height);
  const fixed=o.gapExplicit||explicit.includes('@')||explicit.includes('r');
- let result:BandPlan={slot:nominal};
+ // Slot is the pre-rotation band. Reserve the oriented envelope separately
+ // (without applying author translation or affecting earlier glyphs).
+ const extent=usesRotation(o.rotate)?(()=>{
+  const b=rotatedBox(withInsets(nominal,o.margin),o.rotate),size=expand(b,o.margin);
+  return rect(b.x-o.margin[3],b.y-o.margin[0],size.w,size.h);
+ })():undefined;
+ let result:BandPlan={slot:nominal,extent};
  if(fixed)return result;
  if(!previous)return result;
  const strength=o.deformation??profile.deformation;

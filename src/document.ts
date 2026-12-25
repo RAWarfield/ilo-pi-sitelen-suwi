@@ -19,11 +19,11 @@ export function documentContent(lines:Block[][],group:(blocks:Block[],initial:Di
    for(const b of bs)cursor=b.options.direction??cursor;
    const mainPaint=main.draw(rect(0,0,main.natural.w,main.natural.h));
    const band=hasPunct?punctuationFit(mainPaint,main.natural,last,profile):undefined;
-   const bandRect=band?.slot;
-   return {natural:{w:Math.max(main.natural.w,bandRect?bandRect.x+bandRect.w:0),h:bandRect?Math.max(main.natural.h,bandRect.y+bandRect.h):main.natural.h},draw:(x:number,y:number)=>{
+   const bandRect=band?.slot,bandExtent=band?.extent??bandRect;
+   return {natural:{w:Math.max(main.natural.w,bandExtent?bandExtent.x+bandExtent.w:0),h:bandExtent?Math.max(main.natural.h,bandExtent.y+bandExtent.h):main.natural.h},draw:(x:number,y:number)=>{
     const a=x===0&&y===0?mainPaint:main.draw(rect(x,y,main.natural.w,main.natural.h));
     if(!band||!bandRect)return a;
-    const p=last.paint(rect(x+bandRect.x,y+bandRect.y,bandRect.w,bandRect.h),band.warp);
+    const p=last.paint(rect(x+bandRect.x,y+bandRect.y,bandRect.w,bandRect.h),band.warp,{rotateInSlot:true});
     return {drawing:{kind:'group',children:[a.drawing,p.drawing],...(bandBehind(last.options,profile)?{paintOrder:[1,0]}:{})} as Drawing,bounds:union([a.bounds,p.bounds])};
    }};
 
